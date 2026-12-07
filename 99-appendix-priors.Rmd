@@ -70,7 +70,7 @@ Smax_hab
 Preliminary runs of the conditioning model included a uniform prior on $log(\alpha)$. However, when the uniform distribution of $log(\alpha)$ is exponentiated into raw space, the choice of the upper boundary on the uniform prior is highly informative on the mean, as described by @thorson_uniform_2017. Instead, we chose a normal prior on $log(\alpha)$ parameterized from a  meta-analysis of spawner-recruitment relationships from across the NE Pacific. For Chinook populations in British Columbia (Cowichan River on Vancouver Island (1 population),  the Fraser River (3 populations), and the Skeena River (6 populations)),  mean productivities were near or less than 1 log(recruits/spawner) (Fig. \@ref(fig:fig-prod-GreenbergIWAM)) [@greenberg_non-stationary_nodate], using  time-series that started between 1984 and 1997 and ended between 2013 and 2016.
 
 
-```{r fig-prod-GreenbergIWAM, fig.cap="Distribution of log producivity  estimated in recent meta-analyses for Cowichan, Fraser and Skeena River Chinook salmon.", fig.width=5, fig.height=3}
+```{r fig-prod-GreenbergIWAM, fig.cap="Distribution of log productivity  estimated in recent meta-analyses for Cowichan, Fraser and Skeena River Chinook salmon.", fig.width=5, fig.height=3}
 
 # logalpha_IWAM <- 1.83
 # logalpha_IWAM_sig <- 0.1 
@@ -114,14 +114,14 @@ ggplot(df, aes(x=Productivity, colour=Source, fill=Source)) +
 As a base case, we chose a mean $log(\alpha)$ of 0.87 (= 2.4 recruits/spawner), equal to the mean estimated for the two most proximate regions, Cowichan and Fraser Rivers [@greenberg_non-stationary_nodate], with a standard deviation equal to twice the standard deviation for Cowichan to allow for a relatively uninformative prior. In two sensitivity analyses, we ran the conditioning model and associated assessments with alternative mean $log(\alpha)$ values to capture the range of Chinook productivities across BC, with a lower mean productivity at 0.63 and higher mean productivity of 1.06 (Fig. \@ref(fig:fig-prod-sensanal)). These alternative values cover a range of +/- 1 recruits/spawner from the mean of 2.4 recruits/spawner for the base case, i.e., 1.9 recruits/spawner for low productivity scenario (log(1.9) = 0.63) to 2.9 recruits/spawner for the high productivity scenario (log(2.9) = 1.06). Although recruits/spawner can be lower 1.9 or higher than 2.9 in any individual year, $log(\alpha)$ captures the average value over the long term which is more moderate than annual values.
 
 
-```{r fig-prod-sensanal, fig.cap="Distribution of priors on productivity, depicting the base case (pink), low productivity (blue), and high productiity (green) scenarios, in log-space (a) and raw space (b). Vertical dashed lines are the means of the distributions.", fig.width=6, fig.height=3}
+```{r fig-prod-sensanal, fig.cap="Distribution of priors on productivity, depicting the base case (pink), low productivity (blue), and high productivity (green) scenarios, in log-space (a) and raw space (b). Vertical dashed lines are the means of the distributions.", fig.width=6, fig.height=3}
 
 knitr::include_graphics(here("figures", "prod_sensanal.png"))
 
 
 ```
 
-The posterior estimate of produtctivity tended to be lower than the prior, suggsting that the data are informative on the posteerior estimate (Fig. \@ref(fig:fig-prod-meta)) . However, the mean of the posterior tended to increase as the prior mean increased, reflecting the influence of the choice of prior on the posterior. 
+The posterior estimate of productivity tended to be lower than the prior, suggesting that the data are informative on the posterior estimate (Fig. \@ref(fig:fig-prod-meta)) . However, the mean of the posterior tended to increase as the prior mean increased, reflecting the influence of the choice of prior on the posterior. 
 
 ```{r fig-prod-meta, fig.cap="Distribution of priors and posteriors on productivity for the low productivity scenario (left columnn, a, d, g), base case (middle colum, b, e, h) and high productivity (right column, c, f, i) scenarios. Nimpkish River is shown in the top row (a, b, c), Salmon River in the middle row (d, e, f), and Adam/Eve River in the bottom row (g, h, i). Vertical dashed lines are the means of the distributions.", fig.width=5, fig.height=5}
 

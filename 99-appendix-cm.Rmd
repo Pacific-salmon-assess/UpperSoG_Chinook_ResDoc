@@ -6,7 +6,7 @@
 
 ## Data
 
-The CWT releases and total hatchery releases were sourced from DFO’s Salmonid Enhancement Program (SEP) Enhancement Planning and Assessment database (EPAD) compiled by Brendan Zoehner (pers. comm, DFO Stock Assessment, BC Islands and Coastal Area). The CWT recoveries were sourced from the Mark Recovery Program (MRP) database by Catarina Wor (pers. comm. DFO Science). Observed escapements and proportion of spawners taken as brood stock were sourced from the New Salmon Escapement Database (NuSEDs), compiled by Théa Rachinsky and Matt Clarke (pers. comm. DFO Stock Assessment, BC Islands and Coastal Area). 
+The CWT releases and total hatchery releases were sourced from DFO’s Salmonid Enhancement Program (SEP) Enhancement Planning and Assessment database (EPAD) compiled by Brendan Zoehner (pers. comm, DFO Stock Assessment, BC Islands and Coastal Area). The CWT recoveries were sourced from the Mark Recovery Program (MRP) database by Catarina Wor (pers. comm. DFO Science). Observed escapements and proportion of spawners taken as brood stock were sourced from the New Salmon Escapement Database (NuSEDs), compiled by Théa Rachinski and Matt Clarke (pers. comm. DFO Stock Assessment, BC Islands and Coastal Area). 
 
 More details on escapement data and sampling methodologies are provided in the Research Document.
 
@@ -15,7 +15,7 @@ More details on escapement data and sampling methodologies are provided in the R
 
 #### Escapement
 
-Escapement abundances prior to removals for brood, CWTs and other purposes were extracted from NUSEDS and reviewed by Théa Rachinsky (DFO Stock Assessment, BC Islands and Coastal Area) for years 1984-2024.The 2025 data were trimmed to match the CWT recovery data. Time-series of the proportion of the escapement removed prior to spawning were also extracted for used in the conditioning model.
+Escapement abundances prior to removals for brood, CWTs and other purposes were extracted from NUSEDS and reviewed by Théa Rachinski (DFO Stock Assessment, BC Islands and Coastal Area) for years 1984-2024.The 2025 data were trimmed to match the CWT recovery data. Time-series of the proportion of the escapement removed prior to spawning were also extracted for used in the conditioning model.
 
 #### CWT releases and recoveries
 
@@ -106,14 +106,8 @@ flextable::flextable(tab1)|>
 
 ```
 
-<!--CH omit:
-| Population | Years |
-|---|---|
-| Quinsam River/Campbell River | 1984-2024 |
-| Adam River | 2002-2024 |
-| Salmon River | 2002-2024 |
-| Nimpkish River | 2001-2024 |
--->
+<!--CH: change parameter labels to match the ones I had to make in appendix-ompars, as csasdown would not render subscripts well-->
+
 
 ## Equations: CWTs
 

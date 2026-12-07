@@ -41,7 +41,7 @@ The schematic in Figure \@ref(fig:fig-cm) shows the interactions among key param
 
 ### DATA INPUTS
 
-Escapement times-series were extracted from NUSEDS reviewed by M. Clarke and T. Rachinksy (DFO BC Coastal and Islands Area) (Fig. \@ref(fig:fig-esc)). Spawner abundances prior to removals for brood, CWT or other purposes were used in the conditioning model as well as the proportion of escapement removed prior to spawning. The 2025 data were trimmed to match the CWT recovery data.
+Escapement times-series were extracted from NUSEDS reviewed by M. Clarke and T. Rachinski (DFO BC Coastal and Islands Area) (Fig. \@ref(fig:fig-esc)). Spawner abundances prior to removals for brood, CWT or other purposes were used in the conditioning model as well as the proportion of escapement removed prior to spawning. The 2025 data were trimmed to match the CWT recovery data.
 
 
 ```{r fig-esc, fig.cap="Observed total escapement (return to river, points with dotted lines) and posterior predicted values (medians and 95% prediction interval), for four populations.", fig.width=5, fig.height=5}
@@ -247,19 +247,19 @@ The time series of spawner abundances used in the assessment was estimated as th
 
 ## PROJECTIONS
 
-Projections were implemented using **salmonMSE**, a management strategy evaluation tool developed for Pacific salmon to evaluate fisheries, hatchery, and habitat management options [@huynh_salmonmse_nodate]. **salmonMSE** uses an operating model to simulate population trajectories and outcomes of management procedures incorporating feedback between them annually (Figure 1). The operating model was parameterized with data and outputs from the conditioning model, expert knowledge, and literature sources. The operating model is defined by five components described below: biological, harvest, hatchery, harvest and historical. 
+Projections were implemented using **salmonMSE**, a management strategy evaluation tool developed for Pacific salmon to evaluate fisheries, hatchery, and habitat management options [@huynh_salmonmse_nodate]. **salmonMSE** uses an operating model to simulate population trajectories and outcomes of management procedures incorporating feedback between them annually (Figure 1). The operating model was parameterized with data and outputs from the conditioning model, expert knowledge, and literature sources. The operating model is defined by five components described below: biological, harvest, hatchery and historical. 
 
 Outcomes were summarized with a range performance metrics related harvest, conservation, and wildness objectives, such as total catches, the probability of exceeding spawner abundance benchmarks or reference points, or probability of being above PNI (proportionate natural influence) thresholds, as described in more detail below. 
 
 
-```{r salmonMSE, fig.cap="Conceptual diagram of the salmonMSE projection tool, adapted from Huynh et al. (in press)."}
+```{r salmonMSE, fig.cap="Conceptual diagram of the salmonMSE projection tool, adapted from Huynh et al. (in press)." , fig.width=5, fig.height=3.5}
 
 knitr::include_graphics(here("figures", "salmonMSE_flowchart_draft_v2_cropped.png"))
 # From salmonMSE tech report
 
 ```
 
-
+<!--CH: move to after hatchery section?-->The biological, harvest, and hatchery model structures align with those components of the conditioning model to ensure estimated parameters represent dynamics expected under projected management scenarios. Two exceptions are that the projection model includes (1) hatchery survival rates inferred from expert sources not included in the conditioning model as the conditioning model  used the historical time-series of hatchery releases as data input, and (2) fitness impacts of introgression between natural-origin and hatchery-origin fish. While introgression from hatchery-origin fish can impact fitness of natural-origin fish over long-time frames and equilibrium conditions over short time frames (e.g., 30 years) these effects are assumed to be negligible.
 
 
 
@@ -269,11 +269,13 @@ knitr::include_graphics(here("figures", "salmonMSE_flowchart_draft_v2_cropped.pn
 
 The biological component of the operating model determines the population and life-history components of projection. This component specified egg-smolt density dependent freshwater survival modeled with a Ricker relationships, age-specific marine survival rates, maturity at age, enroute mortality after fisheries have occurred, pre-spawn mortality rate, and fecundity at age. 
 
-Describe which components included uncertainty, and which included time-varying deviations
+TO DO: Describe which components included uncertainty, and which included time-varying deviations
 
+#### HARVEST COMPONENT
 
-<!--CH: move to after hatchery section?-->The biological, harvest, and hatchery model structures align with those components of the conditioning model to ensure estimated parameters represent dynamics expected under projected management scenarios. Two exceptions are that the projection model includes (1) hatchery survival rates inferred from expert sources not included in the conditioning model as the conditioning model  used the historical time-series of hatchery releases as data input, and (2) fitness impacts of introgression between natural-origin and hatchery-origin fish. While introgression from hatchery-origin fish can impact fitness of natural-origin fish over long-time frames and equilibrium conditions over short time frames (e.g., 30 years) these effects are assumed to be negligible.
+#### HATCHERY COMPONENT
 
+#### HISTORICAL COMPONENT
 
 ### PERFORMANCE MEASURES
 

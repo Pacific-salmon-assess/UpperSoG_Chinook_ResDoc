@@ -4,5 +4,127 @@
 # APPENDIX `r new_appendix()`. PARAMETERS FOR OPERATING MODEL {#app:app-ompars}
 
 ---
+```{r ompars-table-function}
 
-text
+
+# Create tables of OM input parameters
+
+library(readr)
+library(knitr)
+library(ggplot2)
+library(salmonMSE)
+library(tidyverse)
+library(here)
+library(flextable)
+library(officer)
+
+# pop <- "qc"
+# caption <- "Table 1. Table of input parameters for the projection model for Quinsam and Campbell Rivers, specifying the class where they are applied (Biological = Bio, Hatchery, or Harvest) and the parameter source. When parameters are drawn the posterior of the conditioning model, median values and interquartile range are provided here for reference, but the full posterior distributions are used in the projections. For time-varying paratmeters, the time-period over which the paratmeter is averaged is specified. See conditioning model results for uncertainty distributions of parameters at-age, and more details on posterior distributions."
+
+get_OMtable <- function(pop, caption){
+  df <- read_csv(here::here("data", paste0(pop,"-om.csv")),
+                 col_types = cols(
+                   Parameter = col_character(),
+                   Symbol = col_character(),
+                   Values = col_character(),
+                   Class = col_character(),
+                   Source = col_character()
+                 )) %>% rename(Value = Values)
+
+
+  
+ df$Symbol <- recode(
+  df$Symbol,
+  "kappa" = "\u03BA",
+  "phi"   = "\u03C6",
+  "tau"   = "\u03C4",
+  "gamma" = "\u03B3",
+  "theta" = "\u03B8",
+  "fa" = "fₐ",
+  "ra" = "rₐ",
+  # "Smax" = "Sₘₐₓ",
+  "sigma2" = "σ²",
+  "omega2" = "ω²",
+  "senroute" = "s(enroute)",
+  "sprespawn" = "sₚ",
+  "vPT" = "vₚ,",
+  "vT" = "vₜ",
+  "uT" = "uₜ",
+  "smoltrel" = "smoltᵣₑₗ",
+  "seggyear" = "s(egg-year)",
+  "syearsmolt" = "s(year-smolt)",
+  "pescmax" = "p(esc-max)",
+  "pHOSremoval" = "pHOSrem",
+  "h2" = "h²"
+ )
+  
+
+  ft <- flextable(df) |>
+    fontsize(size = 10, part = "all") |>
+    font(fontname = "Arial", part = "all") |>
+    set_caption(
+      align_with_table = FALSE,
+      word_stylename = "Normal") |>
+    # autofit() #|>
+    width(j = 1:ncol(df), width = c(1.5,0.75,1.5,1,2))
+
+  ft <- set_table_properties(
+    ft,
+    opts_word = list(keep_with_next = TRUE,
+                     split = FALSE)
+  )
+
+  # for(i in seq_len(nrow(df))) {
+  #   ft <- compose(
+  #     ft,
+  #     i = i,
+  #     j = "Symbol",
+  #     value = subs[[df$Symbol[i]]]
+  #   )
+  # }
+
+  ft <- italic(ft,
+               j = "Symbol",
+               italic = TRUE,
+               part = "body")
+
+  ft <- set_caption(
+    ft,
+    caption = flextable::as_paragraph(
+      as_chunk(caption,
+               props = fp_text(italic = FALSE)
+      )
+    ),
+    align_with_table = FALSE
+  )
+
+  return(ft)
+
+}
+
+
+```
+```{r qc-OMtable, tab.cap = "Input parameters for the operating model for Quinsam and Campbell Rivers, specifying the model component where they are applied (Biological = Bio, Hatchery, or Harvest) and the parameter source. When parameters are drawn the posterior of the conditioning model, median values and interquartile ranges are provided for reference and the full posterior distributions are used in the projections. For time-varying parameters, the time-period over which the parameter is averaged is specified. See the conditioning model results for uncertainty distributions of parameters that vary by age."}
+
+get_OMtable(pop = "qc", caption = "")
+
+```
+
+```{r nimpkish-OMtable, tab.cap = "Input parameters for the operating model for Nimpkish River, specifying the model component where they are applied (Biological = Bio, Hatchery, or Harvest) and the parameter source. When parameters are drawn the posterior of the conditioning model, median values and interquartile ranges are provided for reference and the full posterior distributions are used in the projections. For time-varying parameters, the time-period over which the parameter is averaged is specified. See the conditioning model results for uncertainty distributions of parameters that vary by age."}
+
+get_OMtable(pop = "nimpkish", caption = "")
+
+```
+
+```{r salmon-OMtable, tab.cap = "Input parameters for the operating model for Salmon River, specifying the model component where they are applied (Biological = Bio, Hatchery, or Harvest) and the parameter source. When parameters are drawn the posterior of the conditioning model, median values and interquartile ranges are provided for reference and the full posterior distributions are used in the projections. For time-varying parameters, the time-period over which the parameter is averaged is specified. See the conditioning model results for uncertainty distributions of parameters that vary by age."}
+
+get_OMtable(pop = "salmon", caption = "")
+
+```
+
+```{r adam-OMtable, tab.cap = "Input parameters for the operating model for Adam/Eve Rivers, specifying the model component where they are applied (Biological = Bio, Hatchery, or Harvest) and the parameter source. When parameters are drawn the posterior of the conditioning model, median values and interquartile ranges are provided for reference and the full posterior distributions are used in the projections. For time-varying parameters, the time-period over which the parameter is averaged is specified. See the conditioning model results for uncertainty distributions of parameters that vary by age."}
+
+get_OMtable(pop = "adam", caption = "")
+
+```
+
