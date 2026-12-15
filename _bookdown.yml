@@ -6,6 +6,7 @@ rmd_files: ["index.Rmd",
             "98-references.Rmd",
             "99-appendix-cm.Rmd",
             "99-appendix-priors.Rmd",
+            "99-appendix-cmout.Rmd",
             "99-appendix-msy.Rmd",
             "99-appendix-rsa.Rmd",
             "99-appendix-ompars.Rmd"]

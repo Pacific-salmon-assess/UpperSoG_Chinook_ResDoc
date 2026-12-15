@@ -62,11 +62,15 @@ opts_chunk$set(
   # fig.asp = 1 / 1.618, # golden ratio; adjust here or by chunk if desired
   dpi = 400 # adjust to taste; larger = higher resolution but larger file size
 )
+
+
+
 ```
 
 ```{r load-libraries-csasdown}
 library(csasdown) # for new_appendix(), current_appendix(), appendix_table_caption()
 library(flextable) # recommended package for adding tables
+
 
 
 ```
@@ -90,5 +94,6 @@ library(ggplot2) # used in examples in template example
 library(tidyverse)
 library(here)
 library(knitr)
+library(officer)
 
 ```

@@ -7,7 +7,6 @@ The Abstract must not be more than half a page (roughly 400 words).
 ```
 # INTRODUCTION{#Intro}
 
-
 Introduction is not mandatory, but when available, it begins on page 1.
 
 # OTHER HEADINGS AS APPROPRIATE
@@ -30,7 +29,7 @@ and bulleted lists:
 
 Note that sub-list items are not supported (you would have to manually apply the List Number 2 or List Bullet 2 style after).
 
-Priors for capacity, $S_{REP}$, are described in Appendix \@ref(app:priors).
+Priors for capacity, $S_{REP}$, are described in Appendix \@ref(app:app-priors).
 
 <!--CH: tips
 //This is a reference to a section: Section \@ref(sec:Methods).

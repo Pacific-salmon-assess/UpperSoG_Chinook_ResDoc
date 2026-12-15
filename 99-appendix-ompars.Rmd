@@ -35,14 +35,14 @@ get_OMtable <- function(pop, caption){
   
  df$Symbol <- recode(
   df$Symbol,
-  "kappa" = "\u03BA",
+  "alpha" = "\u03B1",
   "phi"   = "\u03C6",
   "tau"   = "\u03C4",
   "gamma" = "\u03B3",
   "theta" = "\u03B8",
   "fa" = "fₐ",
   "ra" = "rₐ",
-  # "Smax" = "Sₘₐₓ",
+  "Smax" = "Smax",
   "sigma2" = "σ²",
   "omega2" = "ω²",
   "senroute" = "s(enroute)",
@@ -50,11 +50,11 @@ get_OMtable <- function(pop, caption){
   "vPT" = "vₚ,",
   "vT" = "vₜ",
   "uT" = "uₜ",
-  "smoltrel" = "smoltᵣₑₗ",
+  "smoltrel" = "smolt(rel)ₗ",
   "seggyear" = "s(egg-year)",
   "syearsmolt" = "s(year-smolt)",
   "pescmax" = "p(esc-max)",
-  "pHOSremoval" = "pHOSrem",
+  "pHOSremoval" = "pHOSremoval",
   "h2" = "h²"
  )
   

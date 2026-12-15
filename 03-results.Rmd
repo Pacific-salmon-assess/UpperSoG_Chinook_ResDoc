@@ -3,13 +3,75 @@
 
 # RESULTS
 
+
 ## RAPID STATUS ASSESSMENT
 
 ## CONDITIONING MODEL
 
 ### MODEL FITS AND PARAMETERS
+For Quinsam/Campbell, Nimpkish and Salmon Rivers, models diagnostics indicated good model fits as shown with rhat values less than 1.002, effective sample sizes > 300, lack of divergent transitions, and visual inspection of the chains (Appendix \@ref(app:app-cmout). 
+
+Priors on $S_MAX$ and productivity $\alpha$ were moderately informative on the posterior estimates of those parameters. Posteriors for productivity tended to be lower than the priors, and posteriors for $S_MAX$ were close to or lower than the priors, indicating a lack of information in the data to estimate capacity. Given the sensitivity of posterior estimates to priors on $S_max$ in particular, accessible watershed area estimates underlying priors were reviewed carefully for plausibility in the mean value and ranges of uncertainty. For Salmon River in particular, we identified an alternative estimate of accessible watershed area ($678km^2$ instead of $321km^2$) based on the hypothesis that some habitat features that typically obstruct passage could be passable in years of high water. When we varied this assumption of accessible watershed area and associated prior on $S_MAX$, we found only minimal impacts on SMU assessments and no changes to status (Appendix \@ref(app:app-priors)). We used the base-case accessible watershed area for Salmon River in the results presented here.
+
+
+
+```{r fig-priors-Ricker-Nimpkish, fig.cap="Prior and posterior distributions for Smax and productivity for Nimpkish River", fig.width=6, fig.height=5}
+
+knitr::include_graphics(here("figures", "Woss_prod.png"))
+
+```
+
+```{r fig-priors-Ricker-Salmon, fig.cap="Prior and posterior distributions for Smax and productivity for Nimpkish River", fig.width=6, fig.height=5}
+
+knitr::include_graphics(here("figures", "Salmon_prod.png"))
+
+```
+
+```{r fig-priors-Ricker-Adam, fig.cap="Prior and posterior distributions for Smax and productivity for Nimpkish River", fig.width=6, fig.height=5}
+
+knitr::include_graphics(here("figures", "Adam_prod.png"))
+
+```
+
+
+For Quinsam/Campbell, priors in $S_MAX$ were derived from the empirical time-series, centered on the time-series arithmetic mean of the log(observed escapement), instead of accessible watershed area because recruitment was not limited by spawning habitat due to significant hatchery production. Productivity and $S_MAX$ values were not used to inform MSY-based benchmarks for this population due to lack of density dependence in freshwater survival (see Section Reference Points for alternative candidate values), and different values for these parameters have little influence on historical reconstruction. The conditioning model has flexibility in reconstructing historical abundances given time-varying maturity, marine natural mortality, and process error in egg-smolt survival, which makes $S_MAX$ and productivity difficult to estimate even when reconstructions fit the data well. Additional scrutiny in prior and posterior estimates of $S_MAX$ and productivity was required for natural-origin populations where these parameters were used to inform benchmarks and reference points. 
+
+
+For Adam River, divergent transitions persisted when attempting to estimate both pre-terminal and terminal exploitation given the short time-series and relatively small terminal fishery (on average 33 Quinsam tags/year recovered, range 0-105 tags/year between 2002-2024). For this population, we combined terminal with pre-terminal fisheries and estimated an exploitation for a single  pre-terminal fishery which may lead to small underestimate of total exploitation. This bias is likely negligible given the small magnitude of the terminal fishery. Given similar assumed vulnerabilities of Salmon and Adam River populations to terminal fisheries, for projections, we assumed the same pre-terminal and terminal exploitation rates for Adam River as for Salmon River.
 
 ## POPULATION ASSESSMENTS
+
+### QUINSAM/CAMPBELL RIVERS
+
+The conditioning model provided life-stage specific trends and variability in parameters over time (Fig. \@ref(fig:fig-qcPopAss1)). Interannual variability in smolt production was largely independent of egg production, as expected. Marine survival to age-2 varied between 0.01 and 0.15, where hatchery-origin fish experienced post-release mortality and therefore lower survival to age-2. The proportion of age-2, -3 and -4 fish that were mature increased over the time-series, indicating a decrease in average age at maturity. Productivity was highly variable over the time-series, but without a clear trend. Pre-terminal exploitation rates were near 50% early in the time-series (late 1980s and early 1990s), declined to around 30% in the mid 1990s and have remained relatively consistent since then. Terminal exploitation rates have been near or below 10%, with the exception of 2004-2009, when terminal exploitation rates were >20%. Estimated effective pHOS values have been greater than 50% and PNI values less than 50% for most of the time-series, with the exception of late 1980s and early 1990s when pHOSeff was < 0.5 and PNI >0.5, indicating that the system is dominated by hatchery-origin spawners.  Spawner abundances have varied widely between 909 - 10,682 fish, and have been at or below the candidate upper benchmark for most of the time-series except for brief periods from 1988-1990 and 2001-2002. The aggregate exploitation rate has been above the candidate $U_MSY$ value for most of the time-series, except 1996, 1998-2004, and 2013-2014.        
+
+
+
+```{r fig-qcPopAss1, fig.cap="Quinsam/Campbell River population dynamics as estimated from the conditioning model: (a) smolt abundances along a gradient in egg production relative to median values (horizontal dashed line), labeled with brood year, (b) marine survival to age-2 for natural- and hatchery-origin fish with 95% credible intervals, (c) proportion of fish that are mature at each age with 95% credible intervals, (d) interannual variability in life-cycle productivity calculated from the egg-smolt productivity, marine survival, age-at-maturity, and fecundity, with 95% credible intervals. ", fig.width=6, fig.height=5}
+
+knitr::include_graphics(here("figures", "QC_gCM1.png"))
+
+```
+
+```{r fig-qcPopAss2, fig.cap="Quinsam/Campbell River exploitation rates and hatchery metrics as estimated from the conditioning model: (a) adult-equivalent pre-terminal exploitation rates with 95% credible intervals, (b) terminal exploitation rates with 95% credible intervals, (c) effective proportion of hatchery-origin spawners, pHOSeff, with 95% credible intervals, (d) proportional natural influence, PNI, with 95% credible intervals.", fig.width=6, fig.height=5}
+
+knitr::include_graphics(here("figures", "QC_gCM2.png"))
+
+```
+
+
+```{r fig-qcPopAss3, fig.cap="Quinsam/Campbell River status on: (a) natural spawner abundances with 95% credible intervals and the candidate upper benchmark (horizontal green line) with interquartile range (green ribbon), and (b) aggregate exploitation rate with 95% credible intervals and Umsy estimated from natural-dominated populations with interquartile range", fig.width=6, fig.height=3}
+
+knitr::include_graphics(here("figures", "QC_gCM3.png"))
+
+```
+
+
+### NIMPKISH RIVER
+
+### SALMON RIVER
+
+### ADAM RIVER
 
 ## SMU ASSESSMENTS
 

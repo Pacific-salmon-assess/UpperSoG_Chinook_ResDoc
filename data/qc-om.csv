@@ -1,11 +1,11 @@
 ﻿Parameter,Symbol,Values,Model component,Source
 Fecundity at age,fa,"Age 2: 0, Age 3: 800, Age 4: 2000, Age 5: 2500","Bio, Hatchery",Walters and Korman (2024)
 Proportion-at-age mature,ra,"Age 2: 0.012, Age 3: 0.16, Age 4: 0.80, Age 5: 1.00","Bio, Hatchery",Estimated from Quinsam/Campbell conditioning model (average 2020-2024)
-Productivity over the life-cycle (recruits/spawner),kappa,1.52 (1.30-1.82),Bio,Estimated from Quinsam/Campbell  conditioning model 
+Productivity over the life-cycle (recruits/spawner),alpha,1.52 (1.30-1.82),Bio,Estimated from Quinsam/Campbell  conditioning model 
 Spawner abundances at maximum recruitment,Smax,"12,204 (7,550 - 23,920)",Bio,Estimated from Quinsam/Campbell  conditioning model 
 Prespawn survival,sprespawn,0.95,"Bio, Hatchery","M. Clarke pers. comm. (DFO Area Stock Assessment), B. Zoehner pers. comm. (DFO Salmonid Enhancement Program)"
-First-year marine natural survival,M,Age 1: 0.00357 (0.0023-0.0051),"Bio, Hatchery",Estimated from Quinsam/Campbell  conditioning model (sampled 1984-2024)
-Natural survival (age 2+),M,"Age 2: 0.7, Age 3:0.8, Age 4+:0. 9","Bio, Hatchery",CTC (2023) 
+First-year marine natural mortality,M,Age 1: 0.00357 (0.0023-0.0051),"Bio, Hatchery",Estimated from Quinsam/Campbell  conditioning model (sampled 1984-2024)
+Marine natural mortality (age 2+),M,"Age 2: 0.7, Age 3:0.8, Age 4+:0. 9","Bio, Hatchery",CTC (2023) 
 Unfished per capita egg production rate (eggs/smolt),phi ,3.715,Bio,Calculated in Quinsam/Campbell  conditioning model assuming base marine mortality and maturity
 Unfished per capita spawners (spawners/smolt),tau,0.002,Bio,Calculated in Quinsam/Campbell  conditioning model assuming assuming base marine mortality and maturity
 Enroute survival,senroute,0.9,"Bio, Hatchery",M. Clarke pers. comm. (DFO Area Stock Assessment)
@@ -18,7 +18,6 @@ Survival of yearling release to smolt stage ,syearsmolt,0.98,Hatchery ,B. Zoehne
 "Relative reproductive success, hatchery spawners",gamma,0.8,Hatchery,Withler et al. (2018)
 Mark rate of hatchery-origin fish,m,1,Hatchery,"For the purposes of removing fish for CWT sampling, mark rate is assumed to be 1. For the purposes of brood removal, mark rate is assumed to be zero as brood is non-selective."
 Maximum natural brood-escapement ratio,pescmax,0.7,Hatchery,"Near maximum oberved ratio of brood to escapement, after enroute mortality"
-Maximum proportion of the natural-origin broodtake from the escapement,pNOBmax,1,Hatchery,Assume no limitation on natural-origin brood from available natural-origin spawners
 "Proportion of hatchery-origin fish removed from spawning grounds, not available for broodtake",pHOSremoval,0.14,Hatchery,"Calculated from average proportion of fish removed for purposes other than brood (data from B. Zoehner, DFO SEP) to hatchery-origin spawners (estimated from conditioning model) (1984-2024) "
 Phenotype optimum,theta,"100 in natural environmental, 80 in hatchery",Hatchery,Withler et al. (2018)
 Phenotype variance,sigma2,10,Hatchery,Withler et al. (2018)

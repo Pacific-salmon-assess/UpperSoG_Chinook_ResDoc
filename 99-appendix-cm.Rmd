@@ -15,7 +15,7 @@ More details on escapement data and sampling methodologies are provided in the R
 
 #### Escapement
 
-Escapement abundances prior to removals for brood, CWTs and other purposes were extracted from NUSEDS and reviewed by Théa Rachinski (DFO Stock Assessment, BC Islands and Coastal Area) for years 1984-2024.The 2025 data were trimmed to match the CWT recovery data. Time-series of the proportion of the escapement removed prior to spawning were also extracted for used in the conditioning model.
+Escapements prior to removals for brood collection, CWT sampling or other purposes were extracted from NUSEDS and reviewed by Théa Rachinski (DFO Stock Assessment, BC Islands and Coastal Area) for years 1984-2024.The 2025 data were trimmed to match the CWT recovery data. Time-series of the proportion of the escapement removed prior to spawning were also extracted for used in the conditioning model.
 
 #### CWT releases and recoveries
 
@@ -41,7 +41,7 @@ Escapement abundances were extracted from NUSEDS and reviewed by Matt Clarke (pe
 
 CWT recovery data were extracted from the CTC ‘camp’ data, with assignments to fisheries as for Quinsam and Campbell Rivers with two exceptions. Two terminal fisheries were assigned to escapement as Adam River fish are not thought to be vulnerable to those fisheries: North Georgia Strait Terminal Sport (“TGEO ST TERM S”) and North Georgia Strait Freshwater Sport (“TGS FS”). Also, one terminal fishery was assigned to pre-terminal Johnstone Strait Terminal Sport (“TJNST TERM S”), as the model did not converge with this fishery set to ‘terminal’ due to data limitations. Assigning these CWTs to a pre-terminal instead of terminal fishery will slightly underestimate exploitation, but impacts are likely minimal due to the small size/low vulnerability to this fishery (246 tags over the entire time series). Therefore, for Adam River, only a single pre-terminal fishery ER was estimated, and this exploitation includes the overall impact of pre-terminal and terminal fisheries.
 
-As above, only traditional releases (smolt 0+ and seapen0+) were included), as this is the dominant release type for Quinsam River.
+As above, only traditional releases (smolt 0+ and seapen0+) were included, as this is the dominant release type for Quinsam River.
 
 CWT releases and recoveries 2002-2024 were included to match the start date of the escapement time-series. Available 2025 CWT recovery data do not include US recoveries so were omitted.
 
@@ -55,7 +55,7 @@ Escapement abundances prior to removals for brood and other purposes were extrac
 
 CWT recovery data were extracted from the CTC ‘camp’ data, with assignments to fisheries as for Quinsam and Campbell Rivers with two exceptions.  Recoveries from two terminal fisheries were assigned to escapement as Salmon River fish are not thought to be vulnerable to those fisheries: North Georgia Strait Terminal Sport (“TGEO ST TERM S”) and North Georgia Strait Freshwater Sport (“TGS FS”), similar to Adams River.  Also, recoveries from one terminal fishery were included: Johnstone Strait Terminal Sport (“TJNST TERM S”).
 
-As above, only traditional releases (smolt 0+ and seapen0+) were included), as this is the dominant release type for Quinsam River.
+As above, only traditional releases (smolt 0+ and seapen0+) were included.
 
 CWT release and recoveries from 2002-2024 were included to match the start date of the escapement time-series. Available 2025 CWT recovery data do not include US recoveries so were omitted.
 
@@ -73,7 +73,7 @@ Escapement abundances prior to removals for brood and other purposes were extrac
 
 CWT recovery data were extracted from the CTC ‘camp’ data, with assignments to fisheries as for Quinsam and Campbell Rivers with one exception.  Recoveries from one terminal fishery, North Georgia Strait Freshwater Sport (“TGS FS”),  were assigned to escapement as Nimpkish River fish are not thought to be vulnerable to this fisheries. Recoveries from two terminal fisheries were included: Johnstone Strait Terminal Sport (“TJNST TERM S”) and North Georgia Strait Terminal Sport (“TGEO ST TERM S”), as in Quinsam/Campbell. Unlike Adam and Salmon River, Nimpkish River salmon migrate through mainland inlets and are vulnerable to North Georgia Strait Terminal Sport fishery that operates in these areas (Natt Clarke pers. comm. DFO Stock Assessment, BC Islands and Coastal Area).
 
-As above, only traditional releases (smolt 0+ and seapen0+) were included), as this is the dominant release type for Quinsam River.
+As above, only traditional releases (smolt 0+ and seapen0+) were included.
 
 
 CWT releases and recoveries from 2001-2024 were included to match the start date of the escapement time-series. Available 2025 CWT recovery data do not include US recoveries so were omitted.
@@ -109,7 +109,9 @@ flextable::flextable(tab1)|>
 <!--CH: change parameter labels to match the ones I had to make in appendix-ompars, as csasdown would not render subscripts well-->
 
 
-## Equations: CWTs
+## Equations 
+
+### CWTs
 
 First, life-cycle parameters are informed by fish with CWTs, assuming annually varying estimates of mortality where the number of juveniles, age 1-4 are calculated as:
 
@@ -118,11 +120,11 @@ First, life-cycle parameters are informed by fish with CWTs, assuming annually v
   (\#eq:Njuv-cwt1)
 \end{equation}
 
-where $N^{juv,CWT}_{y,a}$ is the number of juveniles with CWTs in year $y$ at age $a$, $v^{PT}_a$ is the vulnerability to preterminal fishing at age $a$, $F^{PT}_y$is instantaneous pre-terminal fishing mortality in year $y$, $m_{y,a}$ is the proportion that mature in year $y$ at age $a$, and $M_{y,a}$ is the instantaneous natural mortality rate in year $y$ at age $a$. The number of juveniles at age 1 is calculated from the number of hatchery releases $ N^{rel,CWT}$  in year 1 and post-release survival rate $s_{rel}$ to the smolt stage,
+where $N^{juv,CWT}_{y,a}$ is the number of juveniles with CWTs in year $y$ at age $a$, $v^{PT}_a$ is the vulnerability to pre-terminal fishing at age $a$, $F^{PT}_y$is instantaneous pre-terminal fishing mortality in year $y$, $m_{y,a}$ is the proportion that mature in year $y$ at age $a$, and $M_{y,a}$ is the instantaneous natural mortality rate in year $y$ at age $a$. The number of juveniles at age 1 is calculated from the number of sub-yearling hatchery releases $ N^{rel,CWT}$ and post-release survival rate $s^{rel}$ to the smolt stage,
 
 
 \begin{equation}
-  N^{juv,CWT}_{y,1}=N^{rel,CWT}_{y}s_{rel}
+  N^{juv,CWT}_{y,1}=N^{rel,CWT}_{y}s^{rel}
   (\#eq:Njuv-cwt2)
 \end{equation}
 
@@ -154,16 +156,16 @@ C^{CWT,T}_{y,a}=R^{CWT}_{y,a}(1-\exp(-v^{T}_aF^{T}_y)).
   (\#eq:C-cwtt)
 \end{equation}
 
-## Population reconstruction
+### Population reconstruction
 
 For the broader population beyond CWT fish, the model accounts for both natural-origin (NO) and hatchery-origin (HO) spawners.
 
-### Egg-smolt equations
+#### Egg-smolt equations
 
-Egg production $Egg_y$ is calculated from the number of natural-origin and hatchery-origin spawners, $NOS_{y,a}$  and $HOS_{y,a}$, the relative reproductive success of hatchery-origin spawners $γ$, fecundity per spawner by age, $f_a$, and $s^{pre}$, pre-spawn mortality rate, 
+Egg production $Egg_y$ is calculated from the number of natural-origin and hatchery-origin spawners, $NOS_{y,a}$  and $HOS_{y,a}$, the relative reproductive success of hatchery-origin spawners $γ$, fecundity per spawner by age, $f_a$, and $s^{prespawn}$, pre-spawn mortality rate, 
 
 \begin{equation}
-Egg_y=\sum_a f_a s_{pre}(NOS_{y,a}+\gamma HOS_{y,a}).
+Egg_y=\sum_a f_a s^{prespawn}(NOS_{y,a}+\gamma HOS_{y,a}).
   (\#eq:Egg)
 \end{equation}
 
@@ -174,7 +176,7 @@ Smolt_{y+1}=\alpha' Egg_y \exp(-\beta' Egg_y)\exp(-\delta_y)
   (\#eq:Smolt)
 \end{equation}
 
-Where $α$ is the productivity parameter in smolts/egg, $β$ is the density-dependence parameter (inverse of egg numbers at maximum smolt production), and  $δ_y$ is the annual deviation from the spawner-recruitment relationship. The spawner-recruitment relationship was structured as in Walters and Korman (2024) and Filipovic et al. (in press) by defining egg-smolt mortality $M^{egg}_{y}$ as,
+Where $α'$ is the productivity parameter in smolts/egg, $β'$ is the density-dependence parameter (inverse of egg numbers at maximum smolt production), and  $δ_y$ is the annual deviation from the spawner-recruitment relationship. The spawner-recruitment relationship was structured as in Walters and Korman (2024) and Filipovic et al. (in press) by defining egg-smolt mortality $M^{egg}_{y}$ as,
 
 
 \begin{equation}
@@ -186,19 +188,19 @@ where $β×Egg_y$ is a density-dependent mortality term and $δ_y$ is annual dev
 
 
 \begin{equation}
-M^{egg}_{min}=-\log(\kappa)-\log(\phi^{-1})
+M^{egg}_{min}=-\log(\alpha)-\log(\phi^{-1})
   (\#eq:Megg-min)
 \end{equation}
 
-where $κ$ <!--CH: Changing kappa to alpha to match alpha used in main main text for MSY ref points from eq trade-off. CHeck for consistentcy everhwere-->is full life-cycle productivity in units of adults recruits/spawner and  $ϕ$ is eggs produced per juvenile accounting for marine survival, maturity and fecundity at age, and pre-spawn mortality, calculated as,
+where $\alpha$ <!--CH: Changing kappa to alpha to match alpha used in main main text for MSY ref points from eq trade-off. CHeck for consistentcy everhwere-->is full life-cycle productivity in units of adults recruits/spawner and  $ϕ$ is eggs produced per juvenile accounting for marine survival, maturity and fecundity at age, and pre-spawn mortality, calculated as,
 
 
 \begin{equation}
-\phi=\sum_a \ell_a m^{base}_a f_a s_{pre},
+\phi=\sum_a \ell_a m^{base}_a f_a s^{prespawn},
   (\#eq:phi)
 \end{equation}
 
-where $m_a^{base}$ is the base maturity by age (provided as an input parameter), and $\ell_a$ is the survivourship by age,
+where $m_a^{base}$ is the base maturity by age (provided as an input parameter), and $\ell_a$ is the survivorship by age,
 
 
 \begin{equation}
@@ -211,43 +213,43 @@ where $m_a^{base}$ is the base maturity by age (provided as an input parameter),
 \end{equation}
 
 and $M^{base}_{a-1}$ is base natural mortality at age provided as a model input.
-Note, the Ricker $α$  and $β$ parameters in Equation (7) can then be defined using full life-cycle parameters as, 
+Note, the Ricker $α'$  and $β'$ parameters in Equation \@ref(eq:Megg) can then be defined using full life-cycle parameters as, 
 
 \begin{equation}
-\alpha= \kappa / \phi
+\alpha'= \alpha / \phi
   (\#eq:alphakappa)
 \end{equation}
 
 \begin{equation}
-\beta= \log(\kappa) / (\phi J^{rep}) 
+\beta'= \frac{\log(\alpha) } {\phi J_{REP} } 
   (\#eq:betakappa)
 \end{equation}
 
-where $J^{rep}$ is the juvenile smolt production at replacement, calculated from $S^{rep,base}$, base spawner abundances at replacement,
+where $J_{REP}$ is the juvenile smolt production at replacement, calculated from $S_{REP,base}$, base spawner abundances at replacement,
 
 \begin{equation}
-J^{rep} = S^{rep} \tau 
+J_{REP} = S_{REP} \tau 
   (\#eq:Jrep)
 \end{equation}
 
 and $τ$ is the equilibrium spawners per juvenile,
 
 \begin{equation}
-\tau=sum_a\ell_a m^{base}_a
+\tau=\sum_a\ell_a m^{base}_a
   (\#eq:tau)
 \end{equation}
 
 
 \begin{equation}
-S^{rep,base}=\log(\kappa) S^{max,base}.
+S_{REP,base}=\log(\alpha) S_{MAX,base}.
   (\#eq:srep)
 \end{equation}
 
-Note, the productivity equations \@ref(eq:alphakappa) - \@ref(eq:srep) pertain to initial, base assumptions about maturity and mortality, and can be updated annually. The annual realized productivity, $κ_y$, can be calculated from,
+Note, the productivity equations \@ref(eq:alphakappa) - \@ref(eq:srep) pertain to initial, base assumptions about maturity and mortality, and can be updated annually. The annual realized productivity, $\alpha_y$, can be calculated from,
 
 
 \begin{equation}
-\kappa_y = \alpha \phi_y
+\alpha_y = \alpha' \phi_y
   (\#eq:kappay)
 \end{equation}
 
@@ -255,7 +257,7 @@ where,
 
 
 \begin{equation}
-\phi_y = \sum_a \ell_{y,a} m_{y,a} f_{a} s^{pre}
+\phi_y = \sum_a \ell_{y,a} m_{y,a} f_{a} s^{prespawn}
   (\#eq:phiy)
 \end{equation}
 
@@ -276,20 +278,20 @@ where,
 such that,
 
 \begin{equation}
-S^{rep}_y = \log(\kappa_y) \tau_y/(\beta\phi_y)
+S_{REP,y} = \log(\alpha_y) \frac{\tau_y} {\beta' \phi_y}
   (\#eq:srepy)
 \end{equation}
 
 
 \begin{equation}
-E^{rep}_y = (S^{rep}_y \phi_y)/tau_y.
+E_{REP,y} = \frac{S_{REP,y} \phi_y} {\tau_y}.
   (\#eq:erepy)
 \end{equation}
 
 The annualized productivity can be less than 1, i.e., below replacement if juvenile mortality is high and maturity is late and there are too few returns to replace the population.
 
 
-## Marine life stage
+#### Marine life stage
 
 Age-1 natural-origin juvenile fish $N_{y,a=1}^{juv,NO}$ are equivalent to smolts, such that,
 
@@ -301,7 +303,7 @@ N^{juv,NO}_{y,1}=Smolt_y
 Age-1 hatchery-origin juvenile fish are calculated from hatchery releases, $N_y^{rel}$, as for the CWT fish in Eqn \@ref(eq:Njuv-cwt2).
 
 \begin{equation}
-N^{juv,HO}_{y,1}=N^{rel}_ys_{rel},
+N^{juv,HO}_{y,1}=N^{rel}_y s^{rel},
   (\#eq:NjuvHO)
 \end{equation}
 
@@ -319,7 +321,7 @@ N^{juv,HO}_{y+1,a+1}=N^{juv,HO}_{y,a}\exp(-v^{PT}_aF^{PT}_y)(1-m_{y,a})\exp(-M_{
 \end{equation}
 
 
-## Adult life stage
+#### Adult life stage
 
 The returns and escapement for natural-origin and hatchery-origin fish can then be calculated as,
 
@@ -345,7 +347,7 @@ E^{HO}_{y,a}=R^{HO}_{y,a}\exp(-v^{T}_aF^{T}_y)s^{enroute}
   (\#eq:EHO)
 \end{equation}
 
-where $s^{enroute}$ is enroute survival during return migration. The number of natural-origin and hatchery-origin spawners is then calculated from the escapement and proportion of escapement after enroute mortality that spawn, $p_y^{spawn}$, 
+where $s^{enroute}$ is enroute survival during return migration, and includes any in-river fishing mortality. The number of natural-origin and hatchery-origin spawners is then calculated from the escapement and proportion of escapement after enroute mortality that spawn, $p_y^{spawn}$, 
 
 \begin{equation}
 NOS_{y,a}=E^{NO}_{y,a}p^{spawn}_y
@@ -360,24 +362,24 @@ HOS_{y,a}=E^{HO}_{y,a}p^{spawn}_y
 $p_y^{spawn}$ is calculated from the proportion of spawners not removed for brood or other purposes. The model assumes brood take is non-selective for model stability.
 
 
-## Parameter estimation and priors
+### Parameter estimation and priors
 
-### Natural production
+#### Natural production
 
-A lognormal prior is used for productivity, $κ$, and for $S_{max,base}$,
+A lognormal prior is used for productivity, $\alpha$, and for $S_{MAX,base}$,
 
 \begin{equation}
-\log(\kappa)\sim N(\log\kappa_{mu,prior},\log\kappa_{sig,prior})
+\log(\alpha)\sim N(\log\alpha_{mu},\log\alpha_{sig})
   (\#eq:kappa)
 \end{equation}
 
 \begin{equation}
-\log(S_{max,base})\sim N(\log S_{mu,max,prior},\log S_{sig,max,prior})
+\log(S_{MAX,base})\sim N(\log S_{MAX,mu},\log S_{MAX,sig})
   (\#eq:Smax)
 \end{equation}
 
 
-where $\log\kappa_{mu,prior}$ and $\log\kappa_{sig,prior}$ are the mean and standard deviation on a minimally informative prior on $\log(κ)$ based on a meta-analysis of spawner-recruitment relationships for Chinook salmon across the NE Pacific, and  $\log S_{mu,max,prior}$ and $\log S_{sig,max,prior}$ are the mean and standard deviation of an informative prior on $\log(S_{max,base})$ based on a habitat model that uses accessible watershed area to predict habitat capacity  [@brown_west_2026; @kitching_integrated_nodate]. See Appendix \@ref(app:app-priors) for more details.
+where $\log\alpha_{mu}$ and $\log\alpha_{sig}$ are the mean and standard deviation on a minimally informative prior on $\log(\alpha)$ based on a meta-analysis of spawner-recruitment relationships for Chinook salmon across the NE Pacific, and  $\log S_{MAX,mu}$ and $\log S_{MAX,sig}$ are the mean and standard deviation of an informative prior on $\log(S_{MAX,base})$ based on a habitat model that uses accessible watershed area to predict habitat capacity  [@brown_west_2026; @kitching_integrated_nodate]. See Appendix \@ref(app:app-priors) for more details.
 
 Annual deviations from the egg-smolt relationship were estimated with a normal prior,
 
@@ -386,8 +388,6 @@ Annual deviations from the egg-smolt relationship were estimated with a normal p
   (\#eq:delta)
 \end{equation}
 
-
-with a hyperprior on $\sigma_\delta$, 
 
 \begin{equation}
 \sigma_\delta\sim Gamma(2,5).
@@ -417,9 +417,9 @@ where $M_a^{base}$ are base values for natural mortality by age inputted into th
   (\#eq:sigM)
 \end{equation}
 
-### Fishing mortality
+#### Fishing mortality
 
-Annual fishing mortality values are parameterized as annual deviation from a lognormal distribution,
+Annual fishing mortality values for pre-terminal and terminal fisheries, $F^{PT}$ and $F^{T}$, are parameterized as annual deviation from a lognormal distribution,
 
 \begin{equation}
 F^{PT}_y=exp(a^{PT})exp(\omega^{FPT}_y)
@@ -431,7 +431,7 @@ F^{T}_y=exp(a^{T})exp(\omega^{FT}_y)
   (\#eq:ft)
 \end{equation}
 
-where $a$ is a scaling coefficient for preterminal and terminal fisheries, and $ω$ are annual deviations with priors,
+where $a$ is a scaling coefficient for pre-terminal and terminal fisheries, and $ω$ are annual deviations with priors,
 
 \begin{equation}
 \omega^{FPT}\sim Normal(0,\sigma^2_{FPT})
@@ -444,7 +444,6 @@ where $a$ is a scaling coefficient for preterminal and terminal fisheries, and $
   (\#eq:omegaFT)
 \end{equation}
 
-and hyperpriors on $\sigma^2_{FPT}$ and $\sigma^2_{FT}$,
 
 \begin{equation}
 \sigma^{FPT}\sim Gamma(2,5)
@@ -458,7 +457,8 @@ and hyperpriors on $\sigma^2_{FPT}$ and $\sigma^2_{FT}$,
 \end{equation}
 
 
-### Vulnerability
+
+#### Vulnerability
 
 Vulnerabilities at age for the pre-terminal and terminal fisheries are independent, estimated in logit space with prior density function that is Gaussian,
 
@@ -475,7 +475,7 @@ logit(v^{T}_a)\sim Normal(logit(\mu^{vT}_a),1.75^2)
 
 where $μ_a^{vPT}$ and $μ_a^{vT}$  are the prior means specified as an input to the conditioning model. Vulnerability if fixed at zero for age-1 and one for the maximum age.
 
-### Maturity
+#### Maturity
 
 Maturity-at-age values are similarly estimated in logit space with Gaussian priors from base maturity-at-age parameters ($m_a^{base}$) that are included as inputs to the conditioning model, and standard deviations by age, $σ_a^m$,
 
@@ -484,7 +484,6 @@ logit(m_{y,a})\sim Normal(logit(m^{base}_a),[\sigma^m_a]^2)
   (\#eq:mprior)
 \end{equation}
 
-with a hyperprior on $\sigma^m_a$,
 
 \begin{equation}
 \sigma^{m}_a\sim Gamma(2,5).
@@ -492,7 +491,7 @@ with a hyperprior on $\sigma^m_a$,
 \end{equation}
 
 
-### Spawner abundances
+#### Spawner abundances
 
 Spawner abundances are fit to observed time-series with log-normally distributed errors (see Likelihood section below) with variance, $σ^E$, that includes a prior,
 
@@ -503,7 +502,7 @@ Spawner abundances are fit to observed time-series with log-normally distributed
 \end{equation}
 
 
-## Initial abundances
+### Initial abundances
 
 The equilibrium age distribution in the first year is calculated from the initial juvenile survival $l_a^{Finit}$ and age and the initial Fishing mortality rate for pre-terminal fisheries, $F^{init,PT}$,
 
@@ -537,9 +536,9 @@ where the initial spawners-per-juvenile, $\tau^{init}$ is calculated as,
 \end{equation}
 
 
-## Likelihoods
+### Likelihoods
 
-### Total escapement
+#### Total escapement
 
 The likelihood of the observed total escapement, $\hat E$, is log-normally distributed:
 
@@ -549,9 +548,9 @@ The likelihood of the observed total escapement, $\hat E$, is log-normally distr
 \end{equation}
 
 
-### CWT catches and escapement by age
+#### CWT catches and escapement by age
 
-The likelihoods of the observed CWTs at age in preterminal and terminal fisheries at age, $\hat C_{y,a}^{CWT,PT}$ and $\hat C_{y,a}^{CWT,T}$ , and on the spawning grounds,$\hat E_{y,a}^{CWT}$ , are Poisson distributed,
+The likelihoods of the observed CWTs at age in pre-terminal and terminal fisheries at age, $\hat C_{y,a}^{CWT,PT}$ and $\hat C_{y,a}^{CWT,T}$ , and on the spawning grounds,$\hat E_{y,a}^{CWT}$ , are Poisson distributed,
 
 \begin{equation}
 C^{CWT,PT}_{y,a}\sim Poisson(\lambda^{-1} \hat C^{CWT,PT}_{y,a})
@@ -571,10 +570,115 @@ E^{CWT}_{y,a}\sim Poisson(\lambda^{-1} \hat E^{CWT}_{y,a})
 
 where $λ$ is an expansion factor, currently scaled 1. When CWTs are unexpanded numbers, then the scaling factor can account for the proportion of the population sampled for CWTs (e.g., $λ$= 10 would be appropriate if 10% of the population is sampled for CWTs).
 
-<!-- CH notes: 
 
-- Missing large table of input parameters
-- $\alpha'$ and $\beta'$ is used for for the egg-smolt relationship.
-- Retained $\kappa$ notation consistent with Walters and Korman (2024), but consider switching to \alpha 
--->
+## Input parameters
 
+Parameters for enroute survival, pre-spawn survival, fecundity at age, post-release survival from hatchery to smolt stage, and natural mortality after the 1st year a sea were fixed at values derived from the literature, empirical data, or expert opinion.  Two initial parameters were tuned to improve model fit: initial maturity age age and the initial natural mortality at age for the first marine year. Initial fishing mortality values were expert derived, and did not have an impact final parameter estimates. 
+
+For Salmon River, fecundity is known to be higher than for the other populations in this SMU. For Salmon River, average fecundity was estimated from brood collection at Salmon River 2017-2024, as 5871 over all ages. This fecundity was applied to the dominant, age-5 class, with proportional reductions in eggs/spawner by age according to Walters and Korman (2024) (fecundity of age-3= 32% of age-5, fecundity of age-4 = 80% age 5), assuming 50% proportion female, and same the eggs per female in brood as on the spawning grounds.
+
+
+
+```{r cmpars-table-function}
+
+
+# Create tables of OM input parameters
+
+library(readr)
+library(knitr)
+library(ggplot2)
+library(salmonMSE)
+library(tidyverse)
+library(here)
+library(flextable)
+library(officer)
+
+# pop <- "qc"
+# caption <- "Table 1. Table of input parameters for the projection model for Quinsam and Campbell Rivers, specifying the class where they are applied (Biological = Bio, Hatchery, or Harvest) and the parameter source. When parameters are drawn the posterior of the conditioning model, median values and interquartile range are provided here for reference, but the full posterior distributions are used in the projections. For time-varying paratmeters, the time-period over which the paratmeter is averaged is specified. See conditioning model results for uncertainty distributions of parameters at-age, and more details on posterior distributions."
+
+get_CMtable <- function(pop, caption){
+  df <- read_csv(here::here("data", paste0(pop,"-cm.csv")),
+                 col_types = cols(
+                   Parameter = col_character(),
+                   Symbol = col_character(),
+                   Values = col_character(),
+                   Source = col_character()
+                 )) %>% rename(Value = Values)
+
+
+  
+  ft <- flextable(df) |>
+    fontsize(size = 10, part = "all") |>
+    font(fontname = "Arial", part = "all") |>
+    set_caption(
+      align_with_table = FALSE,
+      word_stylename = "Normal") |>
+    # autofit() #|>
+    width(j = 1:ncol(df), width = c(1.5,0.75,1.5,2))
+
+  ft <- set_table_properties(
+    ft,
+    opts_word = list(keep_with_next = TRUE,
+                     split = FALSE)
+  )
+
+  # for(i in seq_len(nrow(df))) {
+  #   ft <- compose(
+  #     ft,
+  #     i = i,
+  #     j = "Symbol",
+  #     value = subs[[df$Symbol[i]]]
+  #   )
+  # }
+
+  ft <- italic(ft,
+               j = "Symbol",
+               italic = TRUE,
+               part = "body")
+
+  ft <- set_caption(
+    ft,
+    caption = flextable::as_paragraph(
+      as_chunk(caption,
+               props = fp_text(italic = FALSE)
+      )
+    ),
+    align_with_table = FALSE
+  )
+  
+  ft <- padding(ft, padding.top = 6, padding.bottom = 6)
+
+  return(ft)
+
+}
+
+
+```
+
+
+```{r qc-CMtable, tab.cap = "Input parameters for the conditioning model for Quinsam and Campbell Rivers."}
+
+get_CMtable(pop = "qc", caption = "")
+
+```
+
+
+```{r nimpkish-CMtable, tab.cap = "Input parameters for the conditioning model for Nimpkish River."}
+
+get_CMtable(pop = "nimpkish", caption = "")
+
+```
+
+
+```{r salmon-CMtable, tab.cap = "Input parameters for the conditioning model for Salmon River."}
+
+get_CMtable(pop = "salmon", caption = "")
+
+```
+
+
+```{r adam-CMtable, tab.cap = "Input parameters for the conditioning model for Adam/Eve Rivers."}
+
+get_CMtable(pop = "adam", caption = "")
+
+```
