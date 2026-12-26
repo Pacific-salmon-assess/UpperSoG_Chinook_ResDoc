@@ -493,13 +493,7 @@ logit(m_{y,a})\sim Normal(logit(m^{base}_a),[\sigma^m_a]^2)
 
 #### Spawner abundances
 
-Spawner abundances are fit to observed time-series with log-normally distributed errors (see Likelihood section below) with variance, $σ^E$, that includes a prior,
-
-
-\begin{equation}
-\sigma^{E}\sim Gamma(2,5).
-  (\#eq:sigmae)
-\end{equation}
+Spawner abundances are fit to observed time-series with log-normally distributed errors (see Likelihood section below) with variance, $σ^E$ set to 0.1 to ensure the model fit the escapement time-series closely and because the model was not able to separate process and observation errors with a freely estimated $σ^E$.
 
 
 ### Initial abundances

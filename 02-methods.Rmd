@@ -4,18 +4,26 @@
 # METHODS{#Methods}
 
 <!-- CH comment: note for the Nation 'Namgis - both a and g are underlined and there is an apostrophe at the start. Not sure how to do this in Rmd-->
+'N$a\u0331$ $\u0061\u0332$ 'N\u0061\u0332   a\u0331 'Na\u0332 
+
+'N$\underline{a}$m$\underline{g}$is
+
+'Na̲mg̲is
+'Na̲mg̱is
 
 ## SUMMARY
 
-The assessment of status for this SMU was based on two data streams: (1) from three natural-dominated populations with over 20 years of spawner abundance data: Nimpkish, Salmon and Adam Rivers, and (2) from two hatchery-dominated populations: Quinsam and Campbell Rivers. For assessment purposes, abundances for the Quinsam and Campbell Rivers were combined because hatchery fish released from those systems and nearby ocean pens return to both rivers, and it is currently not possible to separately estimate the influence of hatcheries on each.
+The assessment of status for this SMU was based on two data streams, from: (1) three natural-dominated populations: Nimpkish, Salmon and Adam Rivers, and (2) two hatchery-dominated populations: Quinsam and Campbell Rivers. For assessment purposes, abundances for the Quinsam and Campbell Rivers were combined into on population aggregate because hatchery fish released from those systems and nearby ocean pens return to both rivers, and it is currently not possible to separately estimate the influence of hatcheries on each.
 
-Population parameters, exploitation rates and total returns were estimated using a conditioning model parameterized from available spawner, CWT, and hatchery release data, for the three natural-dominated populations and the combined hatchery-dominated population. MSY-based population benchmarks, $S_{gen}$ and 85% $S_{MSY}$, were estimated for the natural-dominated populations only because of the lack of density-dependent dynamics in the Quinsam/Campbell population. The dynamics of that system are dominated by hatchery production and periodic scouring of spawning habitat and are not limited by density.  <!--CH comment: Olivia, please add text and figure demonstrating lack of density dependence for Quinsam/Campbell--> 
+Population parameters, exploitation rates and total returns were estimated using a conditioning model parameterized from available spawner, CWT, and hatchery release data, for the three natural-dominated populations and the combined hatchery-dominated population, Quinsam/Campbell Rivers. MSY-based population benchmarks, $S_{gen}$ and 85% $S_{MSY}$, were estimated for the natural-dominated populations only because of the lack of density-dependent dynamics in the Quinsam/Campbell population. The dynamics of that system are dominated by hatchery production and periodic scouring of spawning habitat and are not limited by spawner density.  <!--CH comment: Olivia, please add text and figure demonstrating lack of density dependence for Quinsam/Campbell--> 
 
-SMU- (and CU-) level assessments were derived by aggregating abundances and benchmarks over the three natural-dominated systems to the SMU (CU) level. Further, time-series of total spawner abundances, catches and returns to the SMU including hatchery-dominated populations are also provided. The Upper Stock Reference (USR) and Removal Reference (RR) were identified for the aggregate of the natural-dominated populations using equilibrium trade-off analyses, where the USR was 85% of $S_{MSY}$ and the RR was $U_{MSY}$ (as in @brown_west_2026 for Chinook salmon the west coast of Vancouver Island). An alternative USR is presented based on 85% of the sum of individual population-level $S_{MSY}$ values.
+CU-level assessments were derived by aggregating abundances and benchmarks over the three natural-dominated systems to the CU level with PNI values > 0.5 and natural environment had a greater impact on adaptive traits than the hatchery environment [@withler_genetically_2018]. For this SMU, aggregate benchmarks at the CU level are equivalent to reference points at the SMU level because it contains only one CU [@dfo_methodologies_2022; @holtGuidelinesDefiningLimit2023], with alternative reference points derived based on whether hatchery-dominated populations were excluded or included from SMU-level assessments. Further, time-series of total spawner abundances, catches, exploitation rates, and returns to the SMU including hatchery-dominated populations are also provided. 
+
+A candidate Upper Stock Reference (USR) and Removal Reference (RR) for the SMU were identified for the aggregate of the natural-dominated populations using equilibrium trade-off analyses, where the candidate USR is identified at 85% of $S_{MSY}$ and a RR at $U_{MSY}$ (as in @brown_west_2026 for Chinook salmon the west coast of Vancouver Island). An alternative candidate USR for the aggregate of the natural-dominated populations is calculated based on 85% of the sum of individual population-level $S_{MSY}$ values. For the hatchery-dominated population, a candidate upper benchmark is identified based on 85% of the spawner abundances that would be expected given exploitation at $U_{MSY}$ identified for the natural-dominated populations. For the aggregate of the natural- and hatchery-dominated populations, an additional candidate USR is calculated based on the sum of candidate upper benchmark for the hatchery-dominated population and the candidate USR from equilibrium trade-off analyses for the natural-dominated populations, as described in more detail in the sections below.
 
 A CU-status based LRP is provided based on the Rapid Status Assessment of the CU, being above 'red' status [@dfo_methodologies_2022, @dfoRapidStatusApproximations2024].
 
-An evaluation of candidate harvest and hatchery management options were explored using projections of the 4 populations: Quinsam/Campbell, Nimpkish, Salmon and Adam Rivers. Projections were run using salmonMSE, a projection model parameterized from the conditioning model, but differs from that model as it tracks dynamics within the hatchery based on empirically estimated survival rates not captured in the conditioning model [@huynh_salmonmse_nodate].  Performance is evaluated against spawner abundance, catch, and PNI objectives within populations, and spawner abundance and catch objectives for the SMU as a whole.
+An evaluation of candidate harvest and hatchery management options were explored using projections of the 4 populations: Quinsam/Campbell, Nimpkish, Salmon and Adam Rivers. Projections were run using salmonMSE, a projection model parameterized from the conditioning model, but differs from that model in that it tracks population dynamics within the hatchery based on empirically estimated survival rates not captured in the conditioning model [@huynh_salmonmse_nodate].  Performance is evaluated against spawner abundance, catch, and PNI objectives within populations, and spawner abundance and catch objectives for the CU and SMU as a whole.
 
 
 ## CONDITIONING MODEL
@@ -24,30 +32,30 @@ An evaluation of candidate harvest and hatchery management options were explored
 
 The conditioning model was based on a state-space, age-structured, life-cycle model with Ricker spawner-recruit dynamics, described by @walters_life_2024 and subsequently applied in a Recovery Potential Assessment for East Coast Vancouver Island Chinook Salmon [@filipovic_recovery_nodate; @dfo_recovery_2025] and rebuilding analyses for Sarita River Chinook salmon. This description is adapted from  @walters_life_2024, @filipovic_recovery_nodate and @huynh_salmonmse_2026, and is provided in more detail with equations in Appendix \@ref(app:app-cm).
 
-The model uses spawner abundance, CWT releases and recoveries, and total hatchery releases to estimate catch, exploitation rates, spawner abundances and total number of returns across 5 age classes (Fig. \@ref(fig:fig-cm)), for each population separately. Briefly, the model estimates freshwater and marine natural mortality rates and fisheries pre-terminal and terminal mortality, where pre-terminal fisheries are defined as occurring on immature fish and terminal fisheries occur on mature fish during return migration prior to river entry. Density-dependence in recruitment is modelled through a Ricker spawner-recruit model reparameterized to predict the annual egg-smolt mortality rate. Marine mortality is assumed to be density-independent. Time-varying parameters are estimated for first marine year mortality rates, maturation rates and fishing (pre-terminal and terminal) mortality rates. 
+The conditioning model uses spawner abundances, CWT releases and recoveries, and total hatchery releases to estimate catch, exploitation rates, spawner abundances and total number of returns across 5 age classes (Fig. \@ref(fig:fig-cm)), for each population separately. Using these data, it estimates freshwater and marine natural mortality, proportion of fish that mature at each age class, and fisheries pre-terminal and terminal mortality and vulnerability by age, where pre-terminal fisheries are defined as occurring on immature fish and terminal fisheries occur on mature fish during return migration prior to river entry. Density-dependence in recruitment is modelled through a Ricker spawner-recruit model reparameterized to predict the annual egg-smolt mortality rate. Marine mortality is assumed to be density-independent. Time-varying parameters are estimated for first marine year mortality, proportion of fish that mature by age and fishing (pre-terminal and terminal) mortality rate. 
 
 
 The model was fit in a Bayesian framework in RTMB (v1.9) using R version 4.5.1 [@r_core_team_r_2025]. Code for the conditioning model is provided in the [salmonMSE Github repository](https://github.com/Blue-Matter/salmonMSE) and applied in the Upper Strait of Georgia Chinook [Github repository](https://github.com/Pacific-salmon-assess/UpperSoG_Chinook).
 
-```{r fig-cm, fig.cap="Schematic of the conditioning model summarizing interactions among key parameters, constants, and state variables modelled in the conditioning model (adapted from Filipovic et al in press). Orange arrows and rectangles represent estimated freshwater and ocean mortality rates. Green arrows and rectangles represent estimated maturation rates. Blue arrows and rectangles represent estimated exploitation. Black rectangles represent assumed constants.  Circles represent life stages (black) and catch (blue). Grey circles, boxes and arrows represent hatchery dynamics not explicitly modelled in the conditioning model, that are inferred from hatchery releases.", fig.width=6.5, fig.height=2.75}
+```{r fig-cm, fig.cap="Schematic of the conditioning model summarizing interactions among key parameters, constants, and state variables modelled in the conditioning model (adapted from Filipovic et al in press). Orange arrows and rectangles represent estimated freshwater and ocean mortality rates. Green arrows and rectangles represent estimated maturation rates. Blue arrows and rectangles represent estimated exploitation. Black rectangles represent assumed constants.  Black circles represent life stage-specific abundances and blue circles are catches. Grey circles, boxes and arrows represent hatchery dynamics not explicitly modelled in the conditioning model, that are inferred from hatchery releases. Asterisk denotes enroute mortality that occured after escapement, though for CWT escapement recoveries enroute mortality was assumed to occur before escapaement.", fig.width=6.5, fig.height=3.2}
 
-knitr::include_graphics(here("figures", "CM-flowchart.png"))
+knitr::include_graphics(here("figures", "CM-flowchartv2.png"))
 
 ```
 
 
-The schematic in Figure \@ref(fig:fig-cm) shows the interactions among key parameters, constants and state variables in the conditioning model. Briefly, egg abundances were calculated based on spawner numbers and assumptions about pre-spawn mortality and age-specific fecundity derived from empirical analyses and expert opinion. Smolt abundances were then calculated from an estimated (density-dependent) Ricker egg-smolt relationship. Survival to age-2 was estimated and assumed to be density-independent and time-varying, whereas marine survival rates at older ages were age-specific and assumed constant over time. The number of immature fish in the ocean at each age was calculated based on the number of fish in the next younger age class, less the proportion that matured and returned to freshwater and the proportion that were vulnerable to pre-terminal fisheries and were exploited. Pre-terminal catch was calculated from age-specific immature abundances, age-specific vulnerability to pre-terminal exploitation, and the pre-terminal exploitation rate. The number of returning adults was calculated as the sum of immature fish at each age that matured.  Terminal catch was calculated from the number of returning adults, age-specific vulnerability to terminal exploitation, and the terminal exploitation rate. Escapement was the abundances of returns less the terminal catch, and spawner abundances accounted for en-route mortality and sampling that removed fish from the spawning grounds for brood or CWT purposes. Hatchery dynamics were not explicitly estimated in the conditioning model (i.e., brood stock collection and mortality in the hatchery were inferred from the data on hatchery releases and not calculated).
+The schematic in Figure \@ref(fig:fig-cm) shows the interactions among key parameters, constants and state variables in the conditioning model. Briefly, egg abundances were calculated based on spawner numbers and assumptions about pre-spawn mortality and age-specific fecundity, both derived from empirical analyses and expert input. Smolt abundances were then calculated from an estimated (density-dependent) Ricker egg-smolt relationship. Survival to age-2 was estimated and assumed to be density-independent and time-varying, whereas marine survival rates at older ages were age-specific and assumed constant over time. The number of immature fish in the ocean at each age was calculated based on the number of fish in the next younger age class, less the proportion that matured and returned to freshwater and the proportion that were vulnerable to pre-terminal fisheries and were exploited. Pre-terminal catch was calculated from age-specific immature abundances, age-specific vulnerability to pre-terminal exploitation, and the pre-terminal exploitation rate based on estimates used by the Chinook Technical Committee of the Pacific Salmon Treaty [@ctc_2023_2023]. The number of returning adults was calculated as the sum of immature fish at each age that matured.  Terminal catch was calculated from the number of returning adults, age-specific vulnerability to terminal exploitation, and the terminal exploitation rate. Escapement was the abundances of returns less the terminal catch accounting for enroute mortality during return migration, and spawner abundances accounted for sampling that removed fish from the spawning grounds for brood or CWT purposes. Hatchery dynamics were not explicitly estimated in the conditioning model. Instead, brood stock collection and mortality in the hatchery were inferred from the data on hatchery releases and not calculated.
 
-Moderately informative priors were included on life-cycle spawner-recruitment parameters (productivity and capacity) based on a meta-analysis of spawner recruitment relationships for Chinook Salmon across the NE Pacific and a habitat model of Chinook capacity (see Appendix \@ref(app:app-priors))). From these life-cycle spawner-recruitment parameters, egg-smolt (Ricker) relationship parameters were derived given assumptions about survival from smolt to egg stages (i.e., parameters for marine survival, maturity at age,  enroute survival, pre-spawn survival, and fecundity at age). Minimally informative priors were used for variance parameters: residuals in egg-smolt relationship, natural mortality in the first year at sea, pre-terminal and terminal fishing mortality, vulnerability at age, maturity at age, and observation error in spawner abundances, as described in Appendix \@ref(app:app-cm).  
+Moderately informative priors were included on life-cycle spawner-recruitment parameters (productivity and capacity) based on a meta-analysis of spawner recruitment relationships for Chinook Salmon across the NE Pacific and a habitat model of Chinook capacity (see Appendix \@ref(app:app-priors)). From these life-cycle spawner-recruitment parameters, egg-smolt (Ricker) relationship parameters were derived given assumptions about survival from smolt to subsequent egg stages (i.e., parameters for marine survival, maturity at age,  enroute survival, pre-spawn survival, and fecundity at age). Minimally informative priors were used for variance parameters: residuals in egg-smolt relationship, natural mortality in the first year at sea, pre-terminal and terminal fishing mortality, vulnerability at age, and maturity at age, as described in Appendix \@ref(app:app-cm).  
 
-There are five main differences between the model described by @walters_life_2024 and the conditioning model presented here. First, the current model estimates both pre-terminal and terminal fisheries from CWT data instead of only pre-terminal fisheries. Second, the current model tracks hatchery-origin and natural-origin fish throughout their life-cycle allowing for the calculation of pHOS and PNI metrics over time, which are not tracked in @walters_life_2024. Third, the current model includes priors on life-cycle productivity and capacity (the Ricker spawner-recruitment parameters) for natural-dominated populations which allows for the estimation of MSY-based benchmarks not included in @walters_life_2024. Fourth, the current model does not include covariates on marine survival (e.g., seal predation and SST), due to weak support for their inclusion for the Upper Strait of Georgia <!--CH comment: Matt can you please elaborate on why this support is weak, if required-->. Fifth, the current application of the conditioning model includes only 5 age classes instead of 6, since age-6 fish are poorly sampled in the CWT monitoring program for Chinook in the Upper Strait of Georgia making their estimation difficult, and they represent a negligible portion of the total production <!--Add % contribution-->.
+There are five main differences between the model described by @walters_life_2024 and the conditioning model presented here. First, the current model estimates both pre-terminal and terminal fisheries from CWT data instead of only pre-terminal fisheries. Second, the current model tracks hatchery-origin and natural-origin fish throughout their life-cycle allowing for the calculation of pHOS and PNI metrics over time, which are not tracked in @walters_life_2024. Third, the current model includes priors on life-cycle productivity and capacity (the Ricker spawner-recruitment parameters) for natural-dominated populations which allows for the estimation of MSY-based benchmarks not included in @walters_life_2024. Fourth, the current model does not include covariates on marine survival (e.g., seal predation and SST), due to weak support for their inclusion for the Upper Strait of Georgia <!--CH comment: Matt can you please elaborate on why this support is weak, if required-->. Fifth, the conditioning model includes only 5 age classes instead of 6, since age-6 fish are poorly sampled in the CWT monitoring program for Chinook in the Upper Strait of Georgia making their estimation difficult, and they represent a negligible portion of the total production<!--Add % contribution-->.
 
 ### DATA INPUTS
 
-Escapement times-series were extracted from NUSEDS reviewed by M. Clarke and T. Rachinski (DFO BC Coastal and Islands Area) (Fig. \@ref(fig:fig-esc)). Spawner abundances prior to removals for brood, CWT or other purposes were used in the conditioning model as well as the proportion of escapement removed prior to spawning. The 2025 data were trimmed to match the CWT recovery data.
+Escapement times-series were extracted from NUSEDS and reviewed by M. Clarke and T. Rachinski (DFO BC Coastal and Islands Area) (Fig. \@ref(fig:fig-esc)). Spawner abundances prior to removals for brood, CWT or other purposes were used in the conditioning model as well as the proportion of escapement removed prior for sampling purposes prior to spawning. The 2025 escapement data were removed from the conditioning model to match the available CWT recovery time-series.
 
 
-```{r fig-esc, fig.cap="Observed total escapement (return to river, points with dotted lines) and posterior predicted values (medians and 95% prediction interval), for four populations.", fig.width=5, fig.height=5}
+```{r fig-esc, fig.cap="Observed total escapement (return to river, points with dotted lines) and posterior predicted values (medians and 95% prediction intervals), for four populations: Quinsam/Campbell, Nimpkish, Salmon and Adam Rivers. Observed escapement values are missing from Nimpkish River in years 2022 and 2023 but were estimated in the conditioning model.", fig.width=5, fig.height=5}
 
 
 knitr::include_graphics(here("figures", "escapements.png"))
@@ -57,7 +65,7 @@ knitr::include_graphics(here("figures", "escapements.png"))
 
 Hatchery release data were complied by DFO's Salmonid Enhancement Program (B. Zoehner, pers. comm.) and include smolt age-0+ releases from in-river hatchery facilities and seapens where releases are expected to return to individual rivers (Fig. \@ref(fig:fig-hatch)). Releases at younger life stages were minimal in most years and were not considered here.
 
-```{r fig-hatch, fig.cap="Hatchery releases of smolt 0+ fish by population", fig.width=5, fig.height=5}
+```{r fig-hatch, fig.cap="Hatchery releases of smolt 0+ fish by population. Hatchery releases were not recorded from the Adam River.", fig.width=5, fig.height=5}
 
 knitr::include_graphics(here("figures", "hatchrel.png"))
   # SEe 00-plot-UpperSoG-data.R
@@ -65,16 +73,16 @@ knitr::include_graphics(here("figures", "hatchrel.png"))
 ```
 
 
-CWT release and recovery data for Quinsam River were complied by DFO SEP and Core Science (B. Zoehner and C. Wor pers. comm.), with recoveries identified in pre-terminal and terminal fisheries (Fig and in the escapement (Fig. \@ref(fig:fig-cwtrel) - \@ref(fig:fig-cwtrec3). 
+CWT release and recovery data for Quinsam River were complied by DFO SEP and DFO Science (B. Zoehner and C. Wor pers. comm.) (Fig. \@ref(fig:fig-cwtrel)), with recoveries identified in pre-terminal and terminal fisheries and in the escapement (Figs. \@ref(fig:fig-cwtrec1)-\@ref(fig:fig-cwtrec3)). 
 
-```{r fig-cwtrel, fig.cap="CWT releases from Quinsam River", fig.width=2.5, fig.height=2.5}
+```{r fig-cwtrel, fig.cap="Chinook CWT releases from Quinsam River", fig.width=2.5, fig.height=2.5}
 
 knitr::include_graphics(here("figures", "cwtQCrel.png"))
   # SEe 00-plot-UpperSoG-data.R
 
 ```
 
-```{r fig-cwtrec1, fig.cap="Quinsam CWT recoveries at age in pre-terminal fisheries (points with dotted lines) and posterior predicted values (medians and 95% prediction interval).", fig.width=5, fig.height=5}
+```{r fig-cwtrec1, fig.cap="Quinsam River Chinook CWT recoveries at age in pre-terminal fisheries (points with dotted lines) and posterior predicted values (medians and 95% prediction intervals).", fig.width=5, fig.height=5}
 
 knitr::include_graphics(here("figures", "cwtQCrecpt.png"))
   # SEe 00-plot-UpperSoG-data.R
@@ -82,14 +90,14 @@ knitr::include_graphics(here("figures", "cwtQCrecpt.png"))
 ```
 
 
-```{r fig-cwtrec2, fig.cap="Quinsam CWT recoveries at age in terminal fisheries (points with dotted lines) and posterior predicted values (medians and 95% prediction interval).", fig.width=5, fig.height=5}
+```{r fig-cwtrec2, fig.cap="Quinsam River Chinook CWT recoveries at age in terminal fisheries (points with dotted lines) and posterior predicted values (medians and 95% prediction intervals).", fig.width=5, fig.height=5}
 
 knitr::include_graphics(here("figures", "cwtQCrect.png"))
   # SEe 00-plot-UpperSoG-data.R
 
 ```
 
-```{r fig-cwtrec3, fig.cap="Quinsam CWT recoveries at age in escapement (points with dotted lines) and posterior predicted values (medians and 95% prediction interval).", fig.width=4, fig.height=4}
+```{r fig-cwtrec3, fig.cap="Quinsam River Chinook CWT recoveries at age in escapement (points with dotted lines) and posterior predicted values (medians and 95% prediction intervals).", fig.width=4, fig.height=4}
 
 knitr::include_graphics(here("figures", "cwtQCrecesc.png"))
   # SEe 00-plot-UpperSoG-data.R
@@ -97,13 +105,13 @@ knitr::include_graphics(here("figures", "cwtQCrecesc.png"))
 ```
 
 
-More details are provided in Appendix \@ref(app:app-cm).
+More details on data used in the conditioning model are provided in Appendix \@ref(app:app-cm).
 
 ## REFERENCE POINTS
 
 ### POPULATION-LEVEL LOWER AND UPPER BENCHMARKS
 
-While the conditioning model provided egg-smolt Ricker parameters, population benchmarks for salmon typically rely on full life-cycle Ricker models that predict adult recruitment as a density-dependent relationship from the number of spawners from the previous generation. The egg-smolt Ricker parameters, $\alpha'$, smolts/eggs at low egg abundances, and $\beta'$, the density-dependence parameter equivalent to the inverse of egg abundances that maximize smolt production, were transformed into full-cycle parameters, $\alpha$ and  $\beta$ after accounting for marine survival, maturation at age, and fecundity (see Appendix \@ref(app:app-cm)), where,
+While the conditioning model provided estimates of egg-smolt Ricker parameters, population benchmarks for salmon typically rely on full life-cycle Ricker models that predict adult recruitment as a density-dependent relationship from the number of spawners from the previous generation. The egg-smolt Ricker parameters, $\alpha'$, smolts/eggs at low egg abundances, and $\beta'$, the density-dependence parameter equivalent to the inverse of egg abundances that maximize smolt production, were transformed into full-cycle parameters, $\alpha$ and  $\beta$ after accounting for marine survival, maturation at age, and fecundity (see Appendix \@ref(app:app-cm)), where,
 
 
 \begin{equation}
@@ -111,7 +119,7 @@ While the conditioning model provided egg-smolt Ricker parameters, population be
   (\#eq:ricker)
 \end{equation}
 
-$R$ is the number of adult recruits, and $S$ is the number of spawners. Assessments under the WSP typically use $S_{gen}$ as a lower benchmark, the spawner abundances that results in recovery to $S_{MSY}$ in one generation in the absence of fishing under equilibrium conditions, and for Chinook salmon, 85% $S_{MSY}$ as an upper benchmark [@grant_speed_2026; @holtIndicatorsStatusBenchmarks2009]. This upper benchmark is slightly higher than the default of 80% $S_{MSY}$ to align with recommended escapement goals for Chinook salmon under the Pacific Salmon Treaty.  $S_{MSY}$ and $S_{gen}$ were calculated using an explicit solution for $S_{MSY}$ [@scheuerellExplicitSolutionCalculating2016],
+$R$ is the number of adult recruits, and $S$ is the number of spawners. Assessments under the WSP typically use $S_{gen}$ as a lower benchmark, the spawner abundances that results in recovery to $S_{MSY}$ in one generation in the absence of fishing under equilibrium conditions, and for Chinook salmon, 85% $S_{MSY}$ as an upper benchmark [@grant_speed_2026; @holtIndicatorsStatusBenchmarks2009]. This upper benchmark is slightly higher than the default of 80% $S_{MSY}$ to align with recommended management thresholds for Chinook salmon under the Pacific Salmon Treaty.  $S_{MSY}$ and $S_{gen}$ were calculated using an explicit solution for $S_{MSY}$ [@scheuerellExplicitSolutionCalculating2016],
 
 \begin{equation}
   S_{MSY} = \frac{1 - \mathit{W}(e^{1-log(\alpha)})}{\beta}
@@ -151,39 +159,47 @@ There are several implicit assumptions frequently associated with these referenc
 
 5. Population dynamics are at equilibrium.
 
-Because this estimation of MSY assumes that exploitation is terminal on fully vulnerable age classes and exploitation on this SMU is largely pre-terminal, catches and associated exploitation rates from the conditioning model must be converted to ‘adult equivalents’ that account for mortality in the ocean and maturation rates that would have occurred if those fish had been caught terminally. This allows for comparability between estimates of $U_{MSY}$ (that assume only terminal fisheries) and estimated total catches and exploitation rates across terminal and pre-terminal fisheries.
+Because this estimation of MSY assumes that exploitation is terminal on fully vulnerable age classes and exploitation on this SMU is largely pre-terminal, catches and associated exploitation rates from the conditioning model must be converted to ‘adult equivalents’ that account for mortality in the ocean and maturation rates that would have occurred if those fish had been caught terminally. This allows for comparison between estimates of $U_{MSY}$ that assume only terminal fisheries and estimated total catches and exploitation rates across terminal and pre-terminal fisheries.
 
-Exploitation rates that maximize sustainable yield in reality differ from $U_{MSY}$ calculated at equilibrium when exploitation occurs in both pre-terminal and terminal fisheries, vulnerability and fecundity vary by age, and recruitment dynamics vary interannually (Appendix \@ref(app:app-msy)). 
+Exploitation rates that maximize sustainable yield in a dynamic system differ from the $U_{MSY}$ calculated under equilibrium assumptions (Eqn. \@ref(eq:umsy)) when exploitation occurs in both pre-terminal and terminal fisheries, vulnerability and fecundity vary by age, and recruitment dynamics vary interannually. See Appendix \@ref(app:app-msy) fo a comparison of MSY estimates. Here we follow previous salmon assessments (<!--ch add citations-->cite Yukon, WCVI, BArkley) and use equilibrium assumptions to estimate MSY values, benchmarks and reference points. 
 
-Spawner-recruitment benchmarks were calculated for each population separately, for the natural-dominated populations only due to the lack of density-dependent dynamics in the Quinsam/Campbell population that were driven by hatchery production instead.
+Spawner-recruitment benchmarks were calculated for the natural-dominated populations only due to the lack of density-dependent dynamics in the hatchery-dominated Quinsam/Campbell population, and for each population separately.
 
 
 ### CU-LEVEL BENCHMARKS AND SMU-LEVEL REFERENCE POINTS
 
-This section addresses the Terms of Reference element 3, to "Evaluate or provide estimates of candidate reference points (e.g., Upper Stock Reference [USR], Target Reference Point [TRP], Removal Reference [RR]) for the stock, and FRPs for the SMU as requested), where possible. The FRP for the SMU will be an exploitation rate (ER)-based and not an abundance-based value." <!--CH comment: The last sentence may be omitted from the ToR.-->
 
-First we estimated a CU-level lower benchmark by summing $S_{gen}$ values from the three natural-dominated populations, given the guidelines from @withler_genetically_2018 for the inclusion of only populations with PNI estimates >0.5 in WSP CU assessments. We identified two candidate upper benchmarks, one calculated by summing 85% $S_{MSY}$ values for the natural-dominated populations, and a second based on equilibrium trade-off analyses described below. 
+We identified two candidate upper benchmarks for the natural-dominated populations in the CU given the guidelines from @withler_genetically_2018 for the inclusion of only populations with PNI estimates >0.5 in WSP CU assessments. We calculated one candidate upper benchmark based on an equilibrium trade-off analysis. This analysis identified the aggregate spawner abundances and exploitation rate for the natural-dominated populations that maximized yield ($S_{MSY}$ and $U_{MSY}$), accounting for differing productivities among populations under equilibrium conditions. This analysis was applied to previously to assessments for west coast Vancouver Island Chinook [@brown_west_2026], Yukon Chinook [@connors_estimates_2022], and Nass and Skeena Chinook [@dfo_biological_2023] and is explained in more detail below. We calculated a second candidate upper benchmark by summing 85% $S_{MSY}$ values for the natural-dominated populations.
 
-Second we identified SMU-level reference points, USR and RR. Aligned with the Terms of Reference element 3b, we identified these reference points using the natural-dominated populations within the SMU. These reference points were estimated using an equilibrium trade-off analysis that accounts for different productivities among component populations, and estimates the aggregate spawner abundances and exploitation that maximizes yield under equilibrium conditions, as applied to assessments for west coast Vancouver Island Chinook [@brown_west_2026], Yukon Chinook [@connors_estimates_2022], and Nass and Skeena Chinook [@dfo_biological_2023]. We recommend the USR derived from the equilibrium trade-off analysis instead of the sum of 85% $S_{MSY}$ values to allow for consistency between the USR and RR and because former accounts for variable productivity among populations when identifying the spawner abundances that maximizes aggregate yield to the CU/SMU.  However, when the USR is used as an upper benchmark for CU status, we recognize the inconsistency in methodology with the lower benchmark based on the sum of $S_{gen}$ values. Both USR values, based on equilibrium trade-off analyses and the sum of 85% $S_{MSY}$ values are provided for completeness.
 
-A TRP is not estimated here because objectives required to identify a target were not provided. 
+For the natural-dominated populations, we estimated a CU-level lower benchmark by summing $S_{gen}$ values across populations.
 
-For the aggregate of natural and hatchery-dominated populations, the 50th percentile of the estimated time-series of aggregate spawner abundances is provided for comparative purposes, but is not intended as an USR. While percentile-based benchmarks have been suggested as benchmarks of CU status under the WSP, these are only recommended under situations when productivity is moderate to high (>2.5 adult recruits/spawner) and harvest rates are low to moderate (<40%) [@holtEvaluatingBenchmarksBiological2018], which does not hold for this SMU. Under these conditions, concurrent declines in abundances and percentile benchmarks can result in status assessments that are more optimistic than those from spawner-recruitment benchmarks, e.g., 85% $S_{MSY}$, due to a shifting baseline [@holtEvaluatingBenchmarksBiological2018]. 
+For the hatchery-dominated population, Quinsam/Campbell, standard MSY-based benchmarks could not be estimated because recruitment is not limited by spawner abundances. Instead, a candidate upper benchmark was estimated as 85% of the average production over the last 10 years including hatchery production minus harvest associated with $U_{MSY}$ derived from the natural-dominated populations. This benchmark represents 85% of the spawner abundances that would result if $U_{MSY}$ from the natural-origin populations were applied to Quinsam/Campbell, and is an approximation of the WSP upper benchmark of 85% $S_{MSY}$.
 
-The FRP is provided as a rate equivalent to the RR instead of abundances, as abundance-based reference points that capture the entire SMU including hatchery-dominated populations could not be identified.
+We also identified SMU-level reference points, USR and RR. Aligned with the Terms of Reference element 3b, we identified these reference points using the natural-dominated populations within the SMU. Since there is only one CU in this SMU, the reference point for the natural-dominated populations within the CU was equivalent to the upper benchmark for the natural-dominated component.
+
+We recommend the USR derived from the equilibrium trade-off analysis instead of the sum of 85% $S_{MSY}$ values to allow for consistency between the USR and RR, and because the equilibrium trade-off analysis accounts for variable productivities among populations.  However, when the USR is used as an upper benchmark for CU status, we recognize the inconsistency in methodology with the lower benchmark based on the sum of $S_{gen}$ values. Both USR values, based on equilibrium trade-off analysis and the sum of 85% $S_{MSY}$ values are provided for completeness
+
+We further estimated a candidate USR for the aggregate of the natural and hatchery-dominated populations as the sum of upper benchmarks for natural-dominated populations, 85% $S_{MSY}$ from the equilibrium trade-off analysis, and upper benchmark for the hatchery dominated populations, as described above.
+
+In addition, for the aggregate of the natural and hatchery-dominated populations, the 50th percentile of the estimated time-series of aggregate spawner abundances is provided for comparative purposes, but is not intended as an USR. While percentile-based benchmarks have been suggested as benchmarks of CU status under the WSP, these are only recommended under situations when productivity is moderate to high (>2.5 adult recruits/spawner) and harvest rates are low to moderate (<40%) [@holtEvaluatingBenchmarksBiological2018], which does not hold for this SMU. Under these conditions, concurrent declines in abundances and percentile benchmarks can result in status assessments that are more optimistic than those from spawner-recruitment benchmarks, e.g., 85% $S_{MSY}$, due to a shifting baseline [@holtEvaluatingBenchmarksBiological2018]. 
+
+A TRP was not estimated here because management objectives required to identify a target were not provided. 
+
+A candidate FRP is provided as a rate equivalent to the RR.
 
 
 #### EQUILIBRIUM TRADE-OFF ANALYSES
 
 
-To estimate $S_{MSY}$ and $U_{MSY}$, the equilibrium spawning population size, $S_{eq}$, was calculated for each of the three natural-dominated populations as,
+To estimate $S_{MSY}$ and $U_{MSY}$, first, the equilibrium spawning population size, $S_{eq}$, was calculated for each of the three natural-dominated populations as,
 
 \begin{equation}
   S_{eq} = \frac{log(\alpha)- (-log(1-U))}{\beta},
   (\#eq:seq)
 \end{equation}
 
-where $U$ is the exploitation rate which was varied between 0–50% in 1% increments (as in @brown_west_2026). Salmon and Adam River Chinook have a different marine spatial distribution than Nimpkish River and are not vulnerable to several terminal fisheries in the Strait of Georgia that Nimpkish and Quinsam/Campbell River fish are vulnerable to (see Appendix \@ref(app:app-cm)) and therefore Salmon and Adam River Chinook experience lower exploitation than Nimpkish and Quinsam/Campbell Rivers. We accounted for this difference in exploitation in the trade-off analyses by aligning exploitation rates of each population according to those that would be experienced simultaneously. Posterior distributions of $log(\alpha)$ and $beta$ were derived in the conditioning models, summarized in Table \@ref(tab:parvals-tradeoff).
+where $U$ is the exploitation rate which was varied between 0–50% in 1% increments as in Brown et al. [-@brown_west_2026]. The Salmon and Adam River populations have a different marine spatial distributions than the Nimpkish and Quinsam/Campbell River populations and are not vulnerable to several terminal fisheries in the Strait of Georgia that Nimpkish and Quinsam/Campbell populations are vulnerable to (see Appendix \@ref(app:app-cm)) and therefore Salmon and Adam River Chinook experience 8% lower exploitation than Nimpkish and Quinsam/Campbell Rivers. We accounted for this difference in exploitation in the trade-off analyses by aligning exploitation rates of each population according to those that would be experienced simultaneously. Posterior distributions of $log(\alpha)$ and $beta$ were derived in the conditioning models, summarized in Table \@ref(tab:parvals-tradeoff).
 
 
 ```{r parvals-tradeoff, tab.cap="Full life-cycle population parameters used in equilibrium trade-off analyses for Adam, Salmon and Nimpkish Rivers. Log(alpha) is the logarithm of the productivity parameter, or log(adult recruits/spawner) at low spawner abundances, and beta is the density dependence parameter, or the inverse of spawners at maximum recruitment. 95% confidence intervals are shown in parentheses."}
@@ -207,7 +223,7 @@ pars <- pars %>% mutate(
     )%>% 
   select(pop, logalpha, beta) %>% 
   rename(Population = pop) 
-pars[1,1] <- "Adam/Eve"
+pars[1,1] <- "Adam"
   
 
 f <- flextable::flextable(pars)|> 
@@ -232,30 +248,30 @@ The corresponding harvest at equilibrium, $H_{eq}$, was then calculated for each
   (\#eq:heq)
 \end{equation}
 
-The $H_{eq}$ values were then summed across the three populations for each level of $U$ to derive the aggregate equilibrium harvest, where exploitation for Salmon and Adam Rivers were shifted to account for their reduced vulnerability to terminal fisheries. When plotted against $U$, this provides the exploitation rate that maximizes yield under equilibrium conditions $U_{MSY}$ as the peak of the curve. The associated sum of $S{eq}$ across the three populations can be plotted as a secondary axes to identify the spawner abundances where yield is maximized, $S_{MSY}$. Uncertainty intervals were generated by repeating this procedure over all 4000 samples of the posteriors for $log(\alpha)$ and $beta$.
+The $H_{eq}$ values were then summed across the three populations for each level of $U$ to derive the aggregate equilibrium harvest, where exploitation for Salmon and Adam Rivers were shifted to account for their reduced vulnerability to terminal fisheries. When plotted against $U$, this provides the exploitation rate that maximizes yield under equilibrium conditions $U_{MSY}$ as the peak of the curve (see blue curve in Results, Fig. \@ref(fig:fig-eqtradeoff). The associated sum of $S{eq}$ across the three populations can be plotted as a secondary axes to identify the spawner abundances where yield is maximized, $S_{MSY}$. Uncertainty intervals were generated by repeating this procedure over all 4000 samples of the posteriors for $log(\alpha)$ and $\beta$.
 
-We further calculated population-specific $U_{MSY}$ values using Eqn. \@ref(eq:umsy) and parameters in Table \@ref(tab:parvals-tradeoff), and the number of populations that would be exploited above their $U_{MSY}$ for each exploitation rate increment. Additionally, we calculated population-specific $U_{gen}$ values as the exploitation rate where spawner abundances are equivalent to their $S_{gen}$, and for each candidate $U$,  plotted the number of populations where that $U$ is greater than population-specific $U_{gen}$ value. In this way, it is possible to identify how many populations will be exploited sufficiently high for their abundances to drop below $S_{gen}$ when the aggregate sustainable yield is maximized, under equilibrium abundances.
+We further calculated population-specific $U_{MSY}$ values using Eqn. \@ref(eq:umsy) and parameters in Table \@ref(tab:parvals-tradeoff), and the number of populations that would be exploited above their $U_{MSY}$ for each exploitation rate increment in the equilibrium trade-off analysis. Additionally, we calculated population-specific $U_{gen}$ values as the exploitation rate where spawner abundances are equivalent to their $S_{gen}$, and for each candidate $U$,  and for each increment of $U$ calculate the number of populations where that $U$ is greater than population-specific $U_{gen}$ value. In this way, it is possible to identify how many populations will be exploited sufficiently high for their abundances to drop below $S_{gen}$ along a gradient in exploitation rates and equilibrium spawner abundances.
 
 ### RAPID STATUS ASSESSMENT: CU-BASED LRP
 
-CU status was assessed using the WSP Rapid Status assessment approach [@dfoRapidStatusApproximations2024, @pestal_state_2023] applied to the aggregate of the natural-dominated populations: Nimpkish, Salmon and Adam Rivers. The Rapid Status Assessments were developed to provide  widely applicable, comparable, reproducible, transparent, and objective CU statuses based on conservation biology principles and initially applied to International Union for Conservation of Nature (IUCN) assessment processes and adapted for Pacific salmon [@grant_speed_2026]. 
+CU status was assessed using the WSP Rapid Status assessment approach [@dfoRapidStatusApproximations2024; @pestal_state_2023], applied to the aggregate of the natural-dominated populations: Nimpkish, Salmon and Adam Rivers. The Rapid Status Assessment approach was developed to provide widely applicable, comparable, reproducible, transparent, and objective CU statuses based on conservation biology principles that were initially applied to International Union for Conservation of Nature (IUCN) assessment processes and adapted for Pacific salmon [@grant_speed_2026]. 
 
 A status of Green, Amber, or Red was assigned to each year of the historical time-series, representing low, moderate and high extinction risk. Status zones were identified using a combination of metrics and benchmarks according to an algorithm designed to align with expert opinion on the determination of status. Confidence levels were also assigned annually, categorized into low, moderate or high confidence. 
 
 CU-status was determined in an iterative process with input from CU experts from DFO and First Nations to review data and data processing, status determination, and associated narratives (Appendix \@ref(app:app-rsa)). 
 
 
-The time series of spawner abundances used in the assessment was estimated as the sum of population-level estimates from the conditioning model. Status was determined by comparing recent generational average spawner abundances with absolute spawner abundance thresholds 1,500 and 10,000) and lower and upper relative-abundance benchmarks, $S_{gen}$ and 85% $S_{MSY}$. Relative-abundance benchmarks were estimated as described above using outputs form the conditioning model and the equilibrium trade-off analysis.
+The time series of spawner abundances used in the assessment was estimated as the sum of population-level estimates from the conditioning model. For the year 2025, estimate of spawner abundances were not available from the conditioning model, and observed values were used instead. Status was determined by comparing recent generational average spawner abundances with absolute spawner abundance thresholds 1,500 and 10,000, and lower and upper relative-abundance benchmarks, $S_{gen}$ and 85% $S_{MSY}$. Relative-abundance benchmarks were estimated as described above using outputs form the conditioning model and the equilibrium trade-off analysis.
 
 
 ## PROJECTIONS
 
-Projections were implemented using salmonMSE (v 3.1.0), a management strategy evaluation tool developed for Pacific salmon to evaluate fisheries, hatchery, and habitat management options [@huynh_salmonmse_nodate]. salmonMSE uses an operating model to simulate population trajectories and outcomes of management procedures incorporating annual feedback from their implementation (Figure 1). The operating model was parameterized with data and outputs from the conditioning model, expert knowledge, and literature sources. The operating model is defined by three components described below: biological, harvest, hatchery. A fourth salmonMSE component on habitat was not used for this SMU due to lack of available data linking habitat variables to life-stage parameters.  
+Projections were implemented using salmonMSE (v 3.1.0), a management strategy evaluation tool developed for Pacific salmon to evaluate fisheries, hatchery, and habitat management options [@huynh_salmonmse_nodate]. salmonMSE uses an operating model to simulate population trajectories and outcomes of management procedures incorporating annual feedback from their implementation (Figure 1). The operating model was parameterized with data and outputs from the conditioning model, expert knowledge, and literature sources. The operating model is defined by three components described below: biological, harvest, hatchery. A fourth salmonMSE component on habitat was not used for this SMU due to lack of available data linking habitat variables to life-stage parameters, and fifth identifies initial conditions for the projections. 
 
-Outcomes were summarized over multiple performance metrics related harvest, conservation, and wildness objectives, including total catches, the probability of exceeding spawner abundance benchmarks or reference points, above probability of being above PNI (proportionate natural influence) thresholds, as described in more detail below. 
+Outcomes were summarized over multiple performance metrics related harvest, conservation, and wildness objectives for the hatchery, including total catches, the probability of exceeding spawner abundance benchmarks or reference points, and probability of being above PNI (proportionate natural influence) thresholds, as described in more detail below. 
 
 
-```{r salmonMSE, fig.cap="Conceptual diagram of the salmonMSE projection tool, adapted from Huynh et al. (in press)." , fig.width=6, fig.height=3.5}
+```{r salmonMSE, fig.cap="Conceptual diagram of the salmonMSE projection tool applied to Upper Strait of Georgia Chinook, adapted from Huynh et al. (in press)." , fig.width=6, fig.height=3}
 
 knitr::include_graphics(here("figures", "salmonMSE_flowchart_draft_v2_cropped.png"))
 # From salmonMSE tech report
@@ -267,18 +283,18 @@ knitr::include_graphics(here("figures", "salmonMSE_flowchart_draft_v2_cropped.pn
 
 ### salmonMSE OVERVIEW
 
-#### BIOLOIGCAL COMPONENT
+#### BIOLOGICAL COMPONENT
 
-The biological component of the operating model determined population and life-history components of projection, including Ricker spawner-recruitment relationship, age-specific marine survival rates, maturity at age, enroute survival after fisheries have occurred, pre-spawn survival, and fecundity at age, aligned with the structure of the conditioning model. An egg-smolt (Ricker) relationship was derived based on the total life-cycle spawner-recruitment parameters, age-specific marine survival, age-at-maturity, enroute survival, pre-spawn survival and fecundity at age.
+The biological component of the operating model determined population and life-history components of the projection, including freshwater (density-dependent) survival, age-specific marine survival rates, maturity at age, enroute survival after fisheries have occurred, pre-spawn survival, and fecundity at age, aligned with the structure of the conditioning model. An egg-smolt (Ricker) relationship was derived based on the total life-cycle spawner-recruitment parameters, age-specific marine survival, age-at-maturity, enroute survival, pre-spawn survival and fecundity at age.
 
-Where possible, parameters were estimated from the conditioning model and included uncertainties sampled from the posterior distributions: spawner-recruitment productivity and capacity, maturity at age, first year of marine survival, pre-terminal and terminal vulnerability at age, and initial age-specific abundances. The remaining parameters were fixed based on expert opinion or derived from the literature, as in the conditioning model. 
+Where possible, parameters were estimated from the conditioning model and included uncertainties sampled from the posterior distributions: spawner-recruitment (full life-cycle) productivity and capacity, maturity at age, first year of marine survival, pre-terminal and terminal vulnerability at age, and initial age-specific abundances. Remaining parameters were fixed based on expert opinion or derived from the literature, as in the conditioning model. 
 
-Interannual variability was included in the population projections via annual deviations in the egg-smolt relationship and annual deviations in the first-year marine mortality rate, with standard deviations estimated from the conditioning model. 
+Interannual variability was included in the projections via annual deviations in the egg-smolt relationship and in the first-year marine mortality rate, where standard deviations were estimated in the conditioning model. 
 
 
 #### HARVEST COMPONENT
 
-The harvest component of the operating model specified exploitation rates for pre-terminal and terminal fisheries based on vulnerabilities to these fisheries estimated in the conditioning model. In simulation, a range in pre-terminal exploitation rates were evaluated from 0%-50% in increments of 2% given a fixed terminal exploitation rate estimated from the conditioning model. In-river fisheries were not included in the simulation due to lack of information to parameterize this harvest and their assumed low impact. However, mortality from in-river fisheries may be partially accounted for within the assumed 10% enroute mortality after terminal fisheries.  
+The harvest component of the operating model specified exploitation rates for pre-terminal and terminal fisheries based on vulnerabilities to these fisheries estimated in the conditioning model. In projections, a range in pre-terminal exploitation rates were evaluated from 0%-50% in increments of 2% given a fixed terminal exploitation rate estimated from the conditioning model. In-river fisheries were not included in the simulation due to lack of information to parameterize this harvest and their assumed low impact. However, mortality from in-river fisheries may be partially accounted for within the assumed 10% enroute mortality that occurred after terminal fisheries.  
 
 Interannual variability in exploitation rates can result from uncertainty in the outcomes from implementing target exploitation rates but was not included in projections due to little impact of including this source of uncertainty when evaluating expected management performance, as documented in previous simulations [@holt_case_2023].
 
@@ -310,7 +326,7 @@ Performance was evaluated as the median values in the last year of the projectio
 
 Projections were run under alternative assumptions about mortality to age-2 (i.e,. the first year at sea) parameterized with mean equal to the lower and upper quartiles (25th and 75th percentile) of the posterior distribution mortality to age-2 from the conditioning model to capture sensitivity to range of consistently low vs high mortality (Fig. \@ref(fig:msurv)). We chose to vary the first-year marine mortality to represent changes in productivity, as it represents a bottle neck in survival across the life-cycle, and is shared among all 4 populations, whereas freshwater survival can vary asynchronously across populations. Projections were run over all combinations of pre-terminal exploitation rates and hatchery releases. Future analyses could evaluate additional changes to freshwater productivity, for examples related to habitat improvements or environmental drivers.
 
-```{r msurv, fig.cap="Distribution of marine survival to age-2 for the base case (grey curve with median at the vertical grey line), lower sensitivity analysis (pink curve and with median at the vertical pink dashed line), and upper sensitivity analysis (blue curve with median at the vertical blue dashed line)" , fig.width=4, fig.height=3.2}
+```{r msurv, fig.cap="Distribution of marine survival to age-2 for the base case (grey curve with median at the vertical grey line), lower sensitivity analysis (pink curve and with median at the vertical pink dashed line), and upper sensitivity analysis (blue curve with median at the vertical blue dashed line)" , fig.width=4, fig.height=3.3}
 
 knitr::include_graphics(here("figures", "msurv_dist.png"))
 
@@ -331,3 +347,4 @@ knitr::include_graphics(here("figures", "AgeComb.png"))
 
 We also ran a sensitivity analysis increasing and decreasing the magnitude of annual deviations in the egg-smolt Ricker relationship (Fig. \@ref(fig:fig-sdev1)) by 25% given hypothesized increases in the variability in population dynamics under climate change and possible decreases under habitat mitigation. 
 
+<!--CH; add plot of wt sens anal-->

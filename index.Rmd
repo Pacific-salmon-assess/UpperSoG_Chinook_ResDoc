@@ -1,13 +1,13 @@
 ---
 english_title: |
-  Status assessment for Upper Strait of Georgia Chinook salmon in 2024
+  Stock status and biological and fishery consequences of alternative harvest and hatchery management options for Upper Strait of Georgia Chinook Salmon (*Oncorhynchus tshawytscha*) 
 french_title: |
   Titre ici (*Nom latin de l'espèce*)
 
 author: |
   Matthew Clarke^1^,
   Carrie A. Holt^2^, and
-  Someone A. Else^3^
+  Everyone A. Else^3^
 
 english_address: |
   ^1^Port Hardy Office\

@@ -1,10 +1,11 @@
 
 \newpage
 
-# RESULTS
-
+# RESULTS{#Results}
 
 ## RAPID STATUS ASSESSMENT
+
+To be completed
 
 ## CONDITIONING MODEL
 
@@ -15,19 +16,19 @@ Priors on $S_MAX$ and productivity $\alpha$ were moderately informative on the p
 
 
 
-```{r fig-priors-Ricker-Nimpkish, fig.cap="Prior and posterior distributions for Smax and productivity for Nimpkish River", fig.width=6, fig.height=5}
+```{r fig-priors-Ricker-Nimpkish, fig.cap="Prior and posterior distributions for Smax and productivity for Nimpkish River", fig.width=5, fig.height=2.2}
 
 knitr::include_graphics(here("figures", "Woss_prod.png"))
 
 ```
 
-```{r fig-priors-Ricker-Salmon, fig.cap="Prior and posterior distributions for Smax and productivity for Nimpkish River", fig.width=6, fig.height=5}
+```{r fig-priors-Ricker-Salmon, fig.cap="Prior and posterior distributions for Smax and productivity for Nimpkish River", fig.width=5, fig.height=2.2}
 
 knitr::include_graphics(here("figures", "Salmon_prod.png"))
 
 ```
 
-```{r fig-priors-Ricker-Adam, fig.cap="Prior and posterior distributions for Smax and productivity for Nimpkish River", fig.width=6, fig.height=5}
+```{r fig-priors-Ricker-Adam, fig.cap="Prior and posterior distributions for Smax and productivity for Nimpkish River", fig.width=5, fig.height=2.2}
 
 knitr::include_graphics(here("figures", "Adam_prod.png"))
 
@@ -43,43 +44,175 @@ For Adam River, divergent transitions persisted when attempting to estimate both
 
 ### QUINSAM/CAMPBELL RIVERS
 
-The conditioning model provided life-stage specific trends and variability in parameters over time (Fig. \@ref(fig:fig-qcPopAss1)). Interannual variability in smolt production was largely independent of egg production, as expected. Marine survival to age-2 varied between 0.01 and 0.15, where hatchery-origin fish experienced post-release mortality and therefore lower survival to age-2. The proportion of age-2, -3 and -4 fish that were mature increased over the time-series, indicating a decrease in average age at maturity. Productivity was highly variable over the time-series, but without a clear trend. Pre-terminal exploitation rates were near 50% early in the time-series (late 1980s and early 1990s), declined to around 30% in the mid 1990s and have remained relatively consistent since then. Terminal exploitation rates have been near or below 10%, with the exception of 2004-2009, when terminal exploitation rates were >20%. Estimated effective pHOS values have been greater than 50% and PNI values less than 50% for most of the time-series, with the exception of late 1980s and early 1990s when pHOSeff was < 0.5 and PNI >0.5, indicating that the system is dominated by hatchery-origin spawners.  Spawner abundances have varied widely between 909 - 10,682 fish, and have been at or below the candidate upper benchmark for most of the time-series except for brief periods from 1988-1990 and 2001-2002. The aggregate exploitation rate has been above the candidate $U_MSY$ value for most of the time-series, except 1996, 1998-2004, and 2013-2014.        
+The conditioning model provided life-stage specific estimates of parameters over time for Quinsam/Campbell River Chinook (Figs. \@ref(fig:fig-qcPopAss1) - \@ref(fig:fig-qcPopAss3)). Smolt abundances were largely independent of egg production, as expected. Marine survival to age-2 varied between 0.01 and 0.15, where hatchery-origin fish experienced post-release mortality and therefore lower survival to age-2 relative to natural-origin fish. The proportion of age-2, -3 and -4 fish that were mature increased over the time-series, indicating a decrease in average age at maturity. Productivity was highly variable over the time-series, but without a clear trend. Pre-terminal exploitation rates were near 50% early in the time-series (late 1980s and early 1990s), declined to around 30% in the mid 1990s and have remained relatively consistent since then. Terminal exploitation rates have been near or below 10%, with the exception of 2004-2009, when terminal exploitation rates were >20%. Estimated effective pHOS values have been greater than 50% and PNI values less than 50% for most of the time-series, with the exception of late 1980s and early 1990s when pHOSeff was < 0.5 and PNI >0.5, indicating that the system is dominated by hatchery-origin spawners.  Spawner abundances have varied widely between 909 - 10,682 fish, and have been at or below the candidate upper benchmark for most of the time-series except for brief periods from 1988-1990 and 2001-2002. The aggregate exploitation rate has been above the candidate $U_{MSY}$ value for most of the time-series, except 1996, 1998-2004, and 2013-2014.    
+
+The upper benchmark was estimated at 7099 (6248-8233 interquartile range) and $U_{MSY}$ at 35% (27%-41% interquartile range), derived from the equilibrium-trade-off analysis for natural-dominated populations. Values derived from the equilibrium trade-off analysis were highly uncertain and 95% credible intervals were not provided as they covered the entire range of the observed data and were not informative. The range used in each case is specified in the figure captions.      
 
 
-
-```{r fig-qcPopAss1, fig.cap="Quinsam/Campbell River population dynamics as estimated from the conditioning model: (a) smolt abundances along a gradient in egg production relative to median values (horizontal dashed line), labeled with brood year, (b) marine survival to age-2 for natural- and hatchery-origin fish with 95% credible intervals, (c) proportion of fish that are mature at each age with 95% credible intervals, (d) interannual variability in life-cycle productivity calculated from the egg-smolt productivity, marine survival, age-at-maturity, and fecundity, with 95% credible intervals. ", fig.width=6, fig.height=5}
+```{r fig-qcPopAss1, fig.cap="Quinsam/Campbell River population dynamics as estimated from the conditioning model: (a) smolt abundances along a gradient in egg production relative to median values (horizontal dashed line), labeled with brood year, (b) marine survival to age-2 for natural- and hatchery-origin fish with 95% credible intervals, (c) proportion of fish that are mature at each age with 95% credible intervals, (d) interannual variability in life-cycle productivity calculated from the egg-smolt productivity, marine survival, age-at-maturity, and fecundity, with 95% credible intervals and a solid horizontal line at replacement. ", fig.width=6, fig.height=5}
 
 knitr::include_graphics(here("figures", "QC_gCM1.png"))
 
 ```
 
-```{r fig-qcPopAss2, fig.cap="Quinsam/Campbell River exploitation rates and hatchery metrics as estimated from the conditioning model: (a) adult-equivalent pre-terminal exploitation rates with 95% credible intervals, (b) terminal exploitation rates with 95% credible intervals, (c) effective proportion of hatchery-origin spawners, pHOSeff, with 95% credible intervals, (d) proportional natural influence, PNI, with 95% credible intervals.", fig.width=6, fig.height=5}
+```{r fig-qcPopAss2, fig.cap="Quinsam/Campbell River exploitation rates and hatchery metrics as estimated from the conditioning model: (a) adult-equivalent pre-terminal exploitation rates with 95% credible intervals, (b) terminal exploitation rates with 95% credible intervals, (c) effective proportion of hatchery-origin spawners, pHOSeff, with 95% credible intervals, (d) proportional natural influence, PNI, with 95% credible intervals.", fig.width=5, fig.height=4.1}
 
 knitr::include_graphics(here("figures", "QC_gCM2.png"))
 
 ```
 
 
-```{r fig-qcPopAss3, fig.cap="Quinsam/Campbell River status on: (a) natural spawner abundances with 95% credible intervals and the candidate upper benchmark (horizontal green line) with interquartile range (green ribbon), and (b) aggregate exploitation rate with 95% credible intervals and Umsy estimated from natural-dominated populations with interquartile range", fig.width=6, fig.height=3}
+```{r fig-qcPopAss3, fig.cap="Quinsam/Campbell River status on: (a) natural spawner abundances with 95% credible intervals and the candidate upper benchmark (horizontal green line with interquartile range, green ribbon), and (b) aggregate exploitation rate with 95% credible intervals and Umsy estimated from natural-dominated populations with interquartile range (grey ribbon).", fig.width=6, fig.height=2.5}
 
 knitr::include_graphics(here("figures", "QC_gCM3.png"))
 
 ```
 
 
-### NIMPKISH RIVER
+### NIMPKISH RIVER 
+
+The conditioning model provided life-stage specific estimates of parameters over time for Nimpkish River Chinook (Figs. \@ref(fig:fig-nimpkishPopAss1)-\@ref(fig:fig-nimpkishPopAss3)). Smolt abundances were weakly related to egg production, with large positive outliers in 2008 and 2010. Similar to Quinsam/Campbell, marine survival to age-2 varied between 0.01 and 0.15. The proportion of age-2, -3 and -4 fish that were mature increased over the time-series, indicating a small decrease in average age at maturity. Productivity was highly variable over the time-series, but without a clear trend. Pre-terminal exploitation rates averaged at 28% (14%-43%), and have shown a recent increasing trend from 2015-2024. Terminal exploitation rates have averaged 13%, with a peak in 2008 and 2009 (28%) and lower values near 10% since 2010. Estimated effective pHOS values have been at or below 25% over the time-series, with PNI values above 0.80 in all years with available estimates except 2004 and 2018, indicating the population is dominated by natural-origin spawners.  Spawner abundances have varied widely between 811 - 6,327 fish, and have been consistently above the lower benchmark since 2010 and above the upper benchmark from 2012-2016 and 2019-2021. The aggregate exploitation rate has been above the candidate $U_{MSY}$ value for most of the time-series except 2013-2014.        
+
+Lower and upper benchmarks were estimated at 1619 (1185-2191 interquartile range; 644-4014 95% credible intervals) and 2482 (1833-3391 interquartile range; 869-6483 95% credible intervals). Benchmarks are estimated assuming average values for population parameters from the conditioning model, and time-varying versions of benchmarks are provided in Fig. \@ref(fig:fig-nimpkishPopAss3) illustrating large interannual variability. $U_{MSY}$ was estimated at 34% (27%-42% interquartile range; 15%-51% 95% credible interval). For benchmarks derived from the conditioning model parameters, interquartile ranges are provided in figures instead of 95% credible intervals as benchmarks are highly uncertain and the 95% credible intervals cover almost the entire range of the data. The range used in each case is specified in the figure captions.      
+
+
+```{r fig-nimpkishPopAss1, fig.cap="Nimpkish River population dynamics as estimated from the conditioning model: (a) smolt abundances along a gradient in egg production relative to median values (horizontal dashed line), labeled with brood year, (b) marine survival to age-2 for natural- and hatchery-origin fish with 95% credible intervals, (c) proportion of fish that are mature at each age with 95% credible intervals, (d) interannual variability in life-cycle productivity calculated from the egg-smolt productivity, marine survival, age-at-maturity, and fecundity, with 95% credible intervals and a solid horizontal line at replacement. ", fig.width=6, fig.height=5}
+
+knitr::include_graphics(here("figures", "Woss_gCM1.png"))
+
+```
+
+```{r fig-nimpkishPopAss2, fig.cap="Nimpkish River exploitation rates and hatchery metrics as estimated from the conditioning model: (a) adult-equivalent pre-terminal exploitation rates with 95% credible intervals, (b) terminal exploitation rates with 95% credible intervals, (c) effective proportion of hatchery-origin spawners, pHOSeff, with 95% credible intervals, (d) proportional natural influence, PNI, with 95% credible intervals.", fig.width=5, fig.height=4.2}
+
+knitr::include_graphics(here("figures", "Woss_gCM2.png"))
+
+```
+
+
+```{r fig-nimpkishPopAss3, fig.cap="Nimpkish River status on: (a) natural spawner abundances with 95% credible intervals (solid black line with grey ribbon), the candidate lower and upper benchmarks (horizontal yellow and green lines, respectively) with interquartile range (yellow and green ribbons), and time-varying versions of those benchmarks (yellow and green dashed lines), and (b) aggregate exploitation rate with 95% credible intervals (red line and ribbon) and average Umsy with interquartile range (black horizontal line with grey ribbon) and time-varying version of Umsy (grey dashed line).", fig.width=6, fig.height=2.5}
+
+knitr::include_graphics(here("figures", "Woss_gCM3.png"))
+
+```
 
 ### SALMON RIVER
 
+
+The conditioning model provided life-stage specific estimates of parameters over time for Salmon River Chinook (Figs. \@ref(fig:fig-salmonPopAss1)-\@ref(fig:fig-salmonPopAss3)). Smolt abundances were weakly related to egg production, with a large positive outlier in 2022. Similar to Quinsam/Campbell, marine survival to age-2 varied between 0.01 and 0.15. The proportion of age-2, -3 and -4 fish that were mature increased over the time-series, indicating a small decrease in average age at maturity. Productivity was highly variable over the time-series, but without a clear trend. Pre-terminal exploitation rates averaged at 27% (13%-38%). Terminal exploitation rates have averaged 13%, with a peak in 2008 and 2009 (28%) and lower values near 10% since 2010. Estimated effective pHOS values have been at or below 25% over most of the time-series except 2016 with an anomalously high value near 1. PNI values have been above 0.80 in all years with available estimates, indicating the population is dominated by natural-origin spawners.  Spawner abundances have varied widely between 48 - 1,974 fish, and have been mostly above the upper benchmark, except for 2002-2004, 2013-2017 and 2019, and above the lower benchmark in all years except 2002-2004 and 2015-2016. The aggregate exploitation rate has been near the candidate $U_{MSY}$ over the time series, rising frequently above it.     
+
+Lower and upper benchmarks were estimated at 308 (203-448 interquartile range; 70-933 95% credible intervals) and 428 (261-665 interquartile range; 63-1488 95% credible intervals). $U_{MSY}$ was estimated at 28% (18%-38% interquartile range; 7%-50% 95% credible interval). Benchmarks are estimated assuming average values for population parameters from the conditioning model, and time-varying versions of benchmarks are provided in Fig. \@ref(fig:fig-salmonPopAss3) illustrating large interannual variability. 
+
+
+```{r fig-salmonPopAss1, fig.cap="Salmon River population dynamics as estimated from the conditioning model: (a) smolt abundances along a gradient in egg production relative to median values (horizontal dashed line), labeled with brood year, (b) marine survival to age-2 for natural- and hatchery-origin fish with 95% credible intervals, (c) proportion of fish that are mature at each age with 95% credible intervals, (d) interannual variability in life-cycle productivity calculated from the egg-smolt productivity, marine survival, age-at-maturity, and fecundity, with 95% credible intervals and a solid horizontal line at replacement. ", fig.width=6, fig.height=5}
+
+knitr::include_graphics(here("figures", "Salmon_gCM1.png"))
+
+```
+
+```{r fig-salmonPopAss2, fig.cap="Salmon River exploitation rates and hatchery metrics as estimated from the conditioning model: (a) adult-equivalent pre-terminal exploitation rates with 95% credible intervals, (b) terminal exploitation rates with 95% credible intervals, (c) effective proportion of hatchery-origin spawners, pHOSeff, with 95% credible intervals, (d) proportional natural influence, PNI, with 95% credible intervals.", fig.width=5, fig.height=4.2}
+
+knitr::include_graphics(here("figures", "Salmon_gCM2.png"))
+
+```
+
+
+```{r fig-salmonPopAss3, fig.cap="Salmon River status on: (a) natural spawner abundances with 95% credible intervals (solid black line with grey ribbon), the candidate lower and upper benchmarks (horizontal yellow and green lines, respectively) with interquartile range (yellow and green ribbons), and time-varying versions of those benchmarks (yellow and green dashed lines), and (b) aggregate exploitation rate with 95% credible intervals (red line and ribbon) and average Umsy estimated with interquartile range (black horizontal line with grey ribbon) and time-varying version of Umsy (grey dashed line).", fig.width=6, fig.height=2.5}
+
+knitr::include_graphics(here("figures", "Salmon_gCM3.png"))
+
+```
+
+
+
 ### ADAM RIVER
 
-## SMU ASSESSMENTS
+
+The conditioning model provided life-stage specific estimates of parameters over time for Adam River Chinook (Figs. \@ref(fig:fig-adamPopAss1)-\@ref(fig:fig-adamPopAss2)). Smolt abundances were weakly related to egg production. Similar to Quinsam/Campbell, marine survival to age-2 varied between 0.01 and 0.15. The proportion of age-2, -3 and -4 fish that were mature increased over the time-series, indicating a small decrease in average age at maturity. Productivity was highly variable over the time-series, but without a clear trend. Spawner abundances have varied widely between 55 - 553 fish, and have been below the upper benchmark in all years except for 2020-2021, and below the lower benchmark in all years except 2002, 2017 and 2020-2021. The aggregate exploitation rate averaged 30% (19%-44%) and has been near or above the candidate $U_{MSY}$ in most years.          
+
+Lower and upper benchmarks were estimated at 309 (2103-454 interquartile range; 80-900 95% credible intervals) and 409 (265-625 interquartile range; 82-1354 95% credible intervals). $U_{MSY}$ was estimated at 27% (20%-34% interquartile range; 9%-43% 95% credible interval). Benchmarks are estimated assuming average values for population parameters from the conditioning model, and time-varying versions of benchmarks are provided in Fig. \@ref(fig:fig-adamPopAss2) illustrating large interannual variability. 
+
+
+```{r fig-adamPopAss1, fig.cap="Adam River population dynamics as estimated from the conditioning model: (a) smolt abundances along a gradient in egg production relative to median values (horizontal dashed line), labeled with brood year, (b) marine survival to age-2 for natural- and hatchery-origin fish with 95% credible intervals, (c) proportion of fish that are mature at each age with 95% credible intervals, (d) interannual variability in life-cycle productivity calculated from the egg-smolt productivity, marine survival, age-at-maturity, and fecundity, with 95% credible intervals and a solid horizontal line at replacement. ", fig.width=6, fig.height=5}
+
+knitr::include_graphics(here("figures", "Adam_gCM1.png"))
+
+```
+
+
+
+```{r fig-adamPopAss2, fig.cap="Adam River status on: (a) natural spawner abundances with 95% credible intervals (solid black line with grey ribbon), the candidate lower and upper benchmarks (horizontal yellow and green lines, respectively) with interquartile range (yellow and green ribbons), and time-varying versions of those benchmarks (yellow and green dashed lines), and (b) aggregate exploitation rate with 95% credible intervals (red line and ribbon) and average Umsy estimated with interquartile range (black horizontal line with grey ribbon) and time-varying version of Umsy (grey dashed line).", fig.width=6, fig.height=2.5}
+
+knitr::include_graphics(here("figures", "Adam_gCM2.png"))
+
+```
+
+
+## REFERENCE POINTS
+
+This section addresses the Terms of Reference element 3, to "Evaluate or provide estimates of candidate reference points (Upper Stock Reference [USR] and Removal Reference [RR])) where possible."
+
+### EQUILIBRIUM TRADEOFF ANALYSES
+
+Equilibrium trade-off analyses illustrate similar UMSY values for the three natural-dominated populations, with aggregate $U_{MSY}$ at 35% (27%-41% interquartile range) as experienced by the Nimpkish River population and 27% (19%-34%) as experienced by Salmon and Adam River populations given their differential vulnerabilities to terminal fisheries in the Strait of Georgia.  $S_{MSY}$ was estimated at 4118 (2935-5579 interquartile range), accounting for variable productivities among all three populations.
+
+
+```{r fig-eqtradeoff, fig.cap=" Aggregate equilibrium trade-off plot for the natural-dominated populations of the Upper Strait of Georgia SMU with three component populations parameterized from the conditioning model. For 1% increments of aggregate exploitation rate (ER; shown in 5% increments as vertical grey bars), the figure shows  estimated median (blue line) and interquartile range (IQR; blue shaded area) for aggregated spawner abundance (bottom axis) and aggregate catch (left axis). The ERs in parentheses represent the ERS experienced by Adam and Salmon River Chinook which are not vulnerable to two terminal fisheries that Nimpkish River Chinook experience. The corresponding number of populations where the aggregate ER exceeds estimated populations-specific UMSY is plotted with respect to the right y-axis where the populations are labelled  next to their population-specific UMSY values; the IQR of population-specific UMSY estimates inform the red shaded area. The black point and whiskers show the estimated midpoint and IQR of SMSY—the equilibrium spawner abundance where harvest is maximized. ", fig.width=4, fig.height=3}
+
+knitr::include_graphics(here("figures", "R-PLOT_equilibrium_harvest_curves.base.png"))
+
+```
+
+We further estimated the aggregate exploitation rates that would result in spawner abundances dropping below population-specific $S_{gen}$ under equilibrium conditions, named '$U_{gen}$', at 42%-44% depending on the population (green lines Fig. \@ref(fig:fig-eqtradeoff-ugen)).
+
+```{r fig-eqtradeoff-ugen, fig.cap=" Aggregate equilibrium trade-off plot for the natural-dominated populations of the Upper Strait of Georgia SMU with three component populations parameterized from the conditioning model, as described in the figure caption above. Green line depicts number of populations where the aggregate exploitation rate exceeds Ugen, the exploitation required to keep abundances above Sgen under equilibrium conditoins. ", fig.width=4, fig.height=3}
+
+knitr::include_graphics(here("figures", "R-PLOT_equilibrium_harvest_curves_Ugen.png"))
+
+```
+
+
+### CANDIDATE USRS AND RR
+
+Two candidate USRs were derived for natural-dominated populations and one for the aggregate of the natural and hatchery dominated populations. An additional percentile-based value is presented, but is not recommended as an USR. 
+
+
+```{r USRs, tab.cap = "Candidate USRs for the natural-dominated populations and aggregate of natural-dominated and hatchery-dominated populations, where percentile-based value is provided in row 4 but is not considered a candidate USR.", fig.width=5, fig.height=4}
+
+df_usr <- read.csv(here("data", "USR.base.csv"))
+
+f <- flextable(df_usr)|> fontsize(size = 10, part = "all") |>
+    font(fontname = "Arial", part = "all") |>
+    set_caption(
+      align_with_table = FALSE,
+      word_stylename = "Normal") |>
+  autofit() #|>
+    # width(j = 1:ncol(df_usr), width = c(1, 1))
+f
+
+
+
+```
+
+The removal reference, $U_{MSY}$, is estimated at 35% (27%-41% interquartile range) for Nimpkish and Quinsam/Campbell Rivers and 27% (19%-34% interquartile range) for Adam and Salmon Rives, given their differential vulnerability to terminal fisheries, as estimated from the equilibrium trade-off analysis. Nimpkish River and Quinsam/Campbell River populations are assumed to have similar vulnerability to terminal fisheries and are therefore assumed to have the same $U_{MSY}$ value.
+
+## SMU ASSESSMENT
+
+Catch, spawners, exploitation rates and adult recruits are provided as a basis for the assessment of this SMU (Fig. \@ref(fig:fig-fourpanel)). Aggregate spawner abundances have been below the USR since 2022, and the natural dominated population has been above the upper benchmark since 2023 and above the lower benchmark since 2010. Total exploitation rates were near the RR for most of the time-series, with exploitation rates much higher than the RR for Quinsam/Campbell in the early 1990s and both Quinsam/Campbell and Nimpkish between 2006-2012. Total exploitation rates have been above the RR for all populations since 2020.  
+
+```{r fig-fourpanel, fig.cap="Time-series of key variables for the SMU assessment as estimated from the conditioning model aggregated over populations. (a) Total, pre-terminal, and terminal catch (blue, red, green lines, respectively) with 95% credible intervals. (b) Total (aggregate) spawner abundances (black line) and spawner abundances from natural-dominated populations only (black dashed line) with 95% credible interavls. The blue horizontal line is the candidate aggregate USR for the SMU, and the green dashed line and red dotted lines are upper and lower benchmarks for the CU (aggregate of the natural-dominated populations), respectively. (c) Total adult-equivalent exploitation rates combining pre-terminal and terminal fisheries by population, with aggregate Umsy estimated for the Nimpkish population and applied to Quinsam/Campbell (solid dashed line with interquartile range) and aggregate Umsy estimated for Adam and Salmon River populations (dotted line with interquartile range). (d) Adult recruitment for the total SMU (black line with 95% credible intervals) and natural-dominated populations only (dashed line with 95% credible intervals).", fig.width=6, fig.height=4.9}
+
+knitr::include_graphics(here("figures", "Fourpanel.base.png"))
+
+```
+
 
 ## PROJECTIONS
 
 ### PERFORMANCE ACROSS HARVEST AND HATCHERY SCENARIOS
 
 Ice cream plots, for a variety of performance metrics, with individual populations in appendix, and aggregate in main document
+
+See OMoutputs.html
 
 ### TRADE-OFFS ACROSS SPAWNER AND CATCH OBJECTIVES
 
