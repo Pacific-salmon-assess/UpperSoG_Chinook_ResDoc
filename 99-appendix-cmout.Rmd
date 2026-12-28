@@ -5,10 +5,10 @@
 
 ---
 
-
+<!--OMIT: 
 ```{r legendpars, tab.cap = "Legend for names of parameter values used in code, for reference for output figures"}
 
-df_legend <- data.frame(Names= c("log_cr", "log_smax", "moadd", "logit_vulPT[1]", "logit_vulPT[2]", "logit_vulPT[3]", "log_FbasePT", "sd_matt[1]", "sd_matt[2]", "sd_matt[3]", "wt_sd", "wto_sd", "fanomalyPT_sd"))
+df_legend <- data.frame(Names= c("log_cr", "log_smax", "moadd", "logit_vulPT[1]", "logit_vulPT[2]", "logit_vulPT[3]", "log_FbasePT", "sd_matt[1]", "sd_matt[2]", "sd_matt[3]", "wt_sd", "wto_sd", "fanomalyPT_sd",  "fanomalyT_sd"))
 df_legend$Symbol <- ""
 # row.names(df_legend) <- c("*log(κ)*", "*log(S^max^)*", "*M^add^*", "*logit(μ^vPT^~a=1~)*", "*logit(μ^vPT^~a=2~)*", "*logit(μ^vPT^~a=3~)*", "*log(a^PT^)*", "*σ^m^~a=1~*", "*σ^m^~a=2~*", "*σ^m^~a=3~*","*σ~δ~*", "*σ~M~*", "*σ~FPT~*")
 
@@ -23,20 +23,21 @@ f
 
 
 ```
+-->
 
 ## QUINSAM/CAMPBELL RIVERS
 
-Estimated parameters are provided in Table \@ref(tab:OMparsQC), with distributions and correlations provided in Figures \@ref(fig:OMparscorQC1)-\@ref(fig:OMparscorQC3). Annual deviations in the egg-smolt relationship and ocean mortality to age-2 are provided in Figures \@ref(fig:OMparswtQC) and \@ref(fig:OMparswtoQC). Prior and posterior estimates are provided in Figure \@ref(fig:priorpostQC).
+Estimated parameters are provided in Table \@ref(tab:OMparsQC), with distributions and correlations provided in Figures \@ref(fig:fig-OMparscorQC-1)-\@ref(fig:fig-OMparscorQC-3). Annual deviations in the egg-smolt relationship and ocean mortality to age-2 are provided in Figures \@ref(fig:fig-OMparswtQC) and \@ref(fig:fig-OMparswtoQC). Prior and posterior estimates are provided in Figure \@ref(fig:fig-priorpostQC). The parameter, $log_cr$ represents the natural logarithm of the compensation ratio (cr), defined in Walters and Korman @walters_life_2024 as the intrinsic productivity parameter. Posterior parameter estimates tended to differ from priors for all populations indicating influence of data over priors in their estimation, with the exception of productivity and $S_{MAX}$ parameters (see Appendix \@ref(app:app-priors)) and age-specific vulnerability to terminal fisheries, which were relatively small components of the total fishery impact.
 
-```{r OMparsQC, tab.cap="Table of parameters for Quinsam/Campbell Rivers estimated in the conditioning model"}
+```{r OMparsQC, tab.cap="Table of parameters for Quinsam/Campbell Rivers estimated in the conditioning model", fig.width = 5, fig.height = 5}
 
-readRDS(here::here("data", "cm_OUT_Qc.rds"))
+readRDS(here::here("data", "cm_OUT_QC.rds"))
 
 
 ```
 
 
-```{r OMparscorQC1, fig.cap="Correlations among population parameter estimates for Quinsam/Campbell Rivers", fig.width = 5, fig.height = 5}
+```{r fig-OMparscorQC-1, fig.cap="Correlations among population parameter estimates for Quinsam/Campbell Rivers", fig.width = 5, fig.height = 5}
 
 knitr::include_graphics(here::here("figures", "diagnosticCorQC1.png"), 
                        )
@@ -45,7 +46,7 @@ knitr::include_graphics(here::here("figures", "diagnosticCorQC1.png"),
 ```
 
 
-```{r OMparscorQC2, fig.cap="Correlations among parameter estimates for Quinsam/Campbell Rivers, for  vulnerability-at-age parameters", fig.width = 4, fig.height = 4}
+```{r fig-OMparscorQC-2, fig.cap="Correlations among parameter estimates for Quinsam/Campbell Rivers, for  vulnerability-at-age parameters", fig.width = 5, fig.height = 5}
 
 knitr::include_graphics(here::here("figures", "diagnosticCorQC2.png"))
 
@@ -53,7 +54,7 @@ knitr::include_graphics(here::here("figures", "diagnosticCorQC2.png"))
 ```
 
 
-```{r OMparscorQC3, fig.cap="Correlations among parameter estimates for Quinsam/Campbell Rivers, for maturity-at-age and variance parameters", fig.width = 6, fig.height = 6}
+```{r fig-OMparscorQC-3, fig.cap="Correlations among parameter estimates for Quinsam/Campbell Rivers, for maturity-at-age and variance parameters", fig.width = 6, fig.height = 6}
 
 knitr::include_graphics(here::here("figures", "diagnosticCorQC3.png"))
 
@@ -61,14 +62,14 @@ knitr::include_graphics(here::here("figures", "diagnosticCorQC3.png"))
 ```
 
 
-```{r OMparswtQC, fig.cap="Posterior estimates of egg mortality deviates from the egg-smolt Ricker relationship for Quinsam/Campbell Rivers (medians and 95% prediction interval).", fig.width=6*0.75, fig.height=5*0.75}
+```{r fig-OMparswtQC, fig.cap="Posterior estimates of egg mortality deviates from the egg-smolt Ricker relationship for Quinsam/Campbell Rivers (medians and 95% prediction interval).", fig.width = 4, fig.height = 3.335}
 
 knitr::include_graphics(here::here("figures", "wtQC.png"))
 
 
 ```
 
-```{r OMparswtoQC, fig.cap="Posterior estimates of age-1 mortality deviates for Quinsam/Campbell Rivers (medians and 95% prediction interval).", fig.width=6*0.75, fig.height=5*0.75}
+```{r fig-OMparswtoQC, fig.cap="Posterior estimates of age-1 mortality deviates for Quinsam/Campbell Rivers (medians and 95% prediction interval).", fig.width = 4, fig.height = 3.33}
 
 knitr::include_graphics(here::here("figures", "wtoQC.png"))
 
@@ -76,7 +77,7 @@ knitr::include_graphics(here::here("figures", "wtoQC.png"))
 ```
 
 
-```{r priorpostQC, fig.cap="Prior (line) and posterior (histogram) for parameter estimates from the conditioning model. For age-2 and 3 vulnerability to pre-terminal fisheries, the prior distributions are flat and are indistinguishable from the x-axis.", fig.width=6, fig.height=6}
+```{r fig-priorpostQC, fig.cap="Prior (line) and posterior (histogram) distributions for parameter estimates from the conditioning model for Quinsam/Campbell Rivers. For age-2 and 3 vulnerability to pre-terminal fisheries, the prior distributions are flat and are indistinguishable from the x-axis.", fig.width=6, fig.height=6}
 
 knitr::include_graphics(here::here("figures", "PriorPostMatQC.png"))
 
@@ -84,7 +85,7 @@ knitr::include_graphics(here::here("figures", "PriorPostMatQC.png"))
 
 ## NIMPKISH RIVER
 
-Estimated parameters are provided in Table \@ref(tab:OMparsNimpkish), with distributions and correlations provided in Figures \@ref(fig:OMparscorNimpkish1)-\@ref(fig:OMparscorNimpkish3). Annual deviations in the egg-smolt relationship and ocean mortality to age-2 are provided in Figures \@ref(fig:OMparswtNimpkish) and \@ref(fig:OMparswtoNimpkish). Prior and posterior estimates are provided in Figure \@ref(fig:priorpostNimpkish).
+Estimated parameters are provided in Table \@ref(tab:OMparsNimpkish), with distributions and correlations provided in Figures \@ref(fig:fig-OMparscorNimpkish1)-\@ref(fig:fig-OMparscorNimpkish3). Annual deviations in the egg-smolt relationship and ocean mortality to age-2 are provided in Figures \@ref(fig:fig-OMparswtNimpkish) and \@ref(fig:fig-OMparswtoNimpkish). Prior and posterior estimates are provided in Figure \@ref(fig:fig-priorpostNimpkish).
 
 ```{r OMparsNimpkish, tab.cap="Table of parameters for Nimpkish River estimated in the conditioning model"}
 
@@ -94,7 +95,7 @@ readRDS(here::here("data", "cm_OUT_Nimpkish.rds"))
 ```
 
 
-```{r OMparscorNimpkish1, fig.cap="Correlations among population parameter estimates for Nimpkish River", fig.width = 5, fig.height = 5}
+```{r fig-OMparscorNimpkish1, fig.cap="Correlations among population parameter estimates for Nimpkish River", fig.width = 5, fig.height = 5}
 
 knitr::include_graphics(here::here("figures", "diagnosticCorNimpkish1.png"), 
                        )
@@ -103,7 +104,7 @@ knitr::include_graphics(here::here("figures", "diagnosticCorNimpkish1.png"),
 ```
 
 
-```{r OMparscorNimpkish2, fig.cap="Correlations among parameter estimates for Nimpkish River, for  vulnerability-at-age parameters"}
+```{r fig-OMparscorNimpkish2, fig.cap="Correlations among parameter estimates for Nimpkish River, for  vulnerability-at-age parameters", fig.width = 5, fig.height = 5}
 
 knitr::include_graphics(here::here("figures", "diagnosticCorNimpkish2.png"))
 
@@ -111,7 +112,7 @@ knitr::include_graphics(here::here("figures", "diagnosticCorNimpkish2.png"))
 ```
 
 
-```{r OMparscorNimpkish3, fig.cap="Correlations among parameter estimates for Nimpkish River, for maturity-at-age and variance parameters"}
+```{r fig-OMparscorNimpkish3, fig.cap="Correlations among parameter estimates for Nimpkish River, for maturity-at-age and variance parameters", fig.width = 6, fig.height = 6}
 
 knitr::include_graphics(here::here("figures", "diagnosticCorNimpkish3.png"))
 
@@ -119,14 +120,14 @@ knitr::include_graphics(here::here("figures", "diagnosticCorNimpkish3.png"))
 ```
 
 
-```{r OMparswtNimpkish, fig.cap="Posterior estimates of egg mortality deviates from the egg-smolt Ricker relationship for Nimpkish River (medians and 95% prediction interval).", fig.width=6*0.75, fig.height=5*0.75}
+```{r fig-OMparswtNimpkish, fig.cap="Posterior estimates of egg mortality deviates from the egg-smolt Ricker relationship for Nimpkish River (medians and 95% prediction interval).", fig.width = 4, fig.height = 3.33}
 
 knitr::include_graphics(here::here("figures", "wtNimpkish.png"))
 
 
 ```
 
-```{r OMparswtoNimpkish, fig.cap="Posterior estimates of age-1 mortality deviates for Nimpkish River (medians and 95% prediction interval).", fig.width=6*0.75, fig.height=5*0.75}
+```{r fig-OMparswtoNimpkish, fig.cap="Posterior estimates of age-1 mortality deviates for Nimpkish River (medians and 95% prediction interval).", fig.width = 4, fig.height = 3.33}
 
 knitr::include_graphics(here::here("figures", "wtoNimpkish.png"))
 
@@ -134,7 +135,7 @@ knitr::include_graphics(here::here("figures", "wtoNimpkish.png"))
 ```
 
 
-```{r priorpostNimpkish, fig.cap="Prior (line) and posterior (histogram) for parameter estimates from the conditioning model. For age-2 and 3 vulnerability to pre-terminal fisheries, the prior distributions are flat and are indistinguishable from the x-axis.", fig.width=6, fig.height=6}
+```{r fig-priorpostNimpkish, fig.cap="Prior (line) and posterior (histogram) distributions for parameter estimates from the conditioning model for Nimpkish River. For age-2 and 3 vulnerability to pre-terminal fisheries, the prior distributions are flat and are indistinguishable from the x-axis.", fig.width=6, fig.height=6}
 
 knitr::include_graphics(here::here("figures", "PriorPostMatNimpkish.png"))
 
@@ -142,7 +143,7 @@ knitr::include_graphics(here::here("figures", "PriorPostMatNimpkish.png"))
 
 ## SALMON RIVER
 
-Estimated parameters are provided in Table \@ref(tab:OMparsSalmon), with distributions and correlations provided in Figures \@ref(fig:OMparscorSalmon1)-\@ref(fig:OMparscorSalmon3). Annual deviations in the egg-smolt relationship and ocean mortality to age-2 are provided in Figures \@ref(fig:OMparswtSalmon) and \@ref(fig:OMparswtoSalmon). Prior and posterior estimates are provided in Figure \@ref(fig:priorpostSalmon).
+Estimated parameters are provided in Table \@ref(tab:OMparsSalmon), with distributions and correlations provided in Figures \@ref(fig:fig-OMparscorSalmon1)-\@ref(fig:fig-OMparscorSalmon3). Annual deviations in the egg-smolt relationship and ocean mortality to age-2 are provided in Figures \@ref(fig:fig-OMparswtSalmon) and \@ref(fig:fig-OMparswtoSalmon). Prior and posterior estimates are provided in Figure \@ref(fig:fig-priorpostSalmon).
 
 
 ```{r OMparsSalmon, tab.cap="Table of parameters for Salmon River estimated in the conditioning model"}
@@ -153,7 +154,7 @@ readRDS(here::here("data", "cm_OUT_Salmon.rds"))
 ```
 
 
-```{r OMparscorSalmon1, fig.cap="Correlations among population parameter estimates for Salmon River", fig.width = 5, fig.height = 5}
+```{r fig-OMparscorSalmon1, fig.cap="Correlations among population parameter estimates for Salmon River", fig.width = 5, fig.height = 5}
 
 knitr::include_graphics(here::here("figures", "diagnosticCorSalmon1.png"), 
                        )
@@ -162,7 +163,7 @@ knitr::include_graphics(here::here("figures", "diagnosticCorSalmon1.png"),
 ```
 
 
-```{r OMparscorSalmon2, fig.cap="Correlations among parameter estimates for Salmon River, for  vulnerability-at-age parameters"}
+```{r fig-OMparscorSalmon2, fig.cap="Correlations among parameter estimates for Salmon River, for  vulnerability-at-age parameters", fig.width = 5, fig.height = 5}
 
 knitr::include_graphics(here::here("figures", "diagnosticCorSalmon2.png"))
 
@@ -170,7 +171,7 @@ knitr::include_graphics(here::here("figures", "diagnosticCorSalmon2.png"))
 ```
 
 
-```{r OMparscorSalmon3, fig.cap="Correlations among parameter estimates for Salmon River, for maturity-at-age and variance parameters"}
+```{r fig-OMparscorSalmon3, fig.cap="Correlations among parameter estimates for Salmon River, for maturity-at-age and variance parameters", fig.width = 6, fig.height = 6}
 
 knitr::include_graphics(here::here("figures", "diagnosticCorSalmon3.png"))
 
@@ -178,14 +179,14 @@ knitr::include_graphics(here::here("figures", "diagnosticCorSalmon3.png"))
 ```
 
 
-```{r OMparswtSalmon, fig.cap="Posterior estimates of egg mortality deviates from the egg-smolt Ricker relationship for Salmon River (medians and 95% prediction interval).", fig.width=6*0.75, fig.height=5*0.75}
+```{r fig-OMparswtSalmon, fig.cap="Posterior estimates of egg mortality deviates from the egg-smolt Ricker relationship for Salmon River (medians and 95% prediction interval).", fig.width = 4, fig.height = 3.33}
 
 knitr::include_graphics(here::here("figures", "wtSalmon.png"))
 
 
 ```
 
-```{r OMparswtoSalmon, fig.cap="Posterior estimates of age-1 mortality deviates for Salmon River (medians and 95% prediction interval).", fig.width=6*0.75, fig.height=5*0.75}
+```{r fig-OMparswtoSalmon, fig.cap="Posterior estimates of age-1 mortality deviates for Salmon River (medians and 95% prediction interval).", fig.width = 4, fig.height = 3.33}
 
 knitr::include_graphics(here::here("figures", "wtoSalmon.png"))
 
@@ -193,7 +194,7 @@ knitr::include_graphics(here::here("figures", "wtoSalmon.png"))
 ```
 
 
-```{r priorpostSalmon, fig.cap="Prior (line) and posterior (histogram) for parameter estimates from the conditioning model. For age-2 and 3 vulnerability to pre-terminal fisheries, the prior distributions are flat and are indistinguishable from the x-axis.", fig.width=6, fig.height=6}
+```{r fig-priorpostSalmon, fig.cap="Prior (line) and posterior (histogram) distributions for parameter estimates from the conditioning model for Salmon River. For age-2 and 3 vulnerability to pre-terminal fisheries, the prior distributions are flat and are indistinguishable from the x-axis.", fig.width=6, fig.height=6}
 
 knitr::include_graphics(here::here("figures", "PriorPostMatSalmon.png"))
 
@@ -201,7 +202,7 @@ knitr::include_graphics(here::here("figures", "PriorPostMatSalmon.png"))
 
 ## ADAM RIVER
 
-Estimated parameters are provided in Table \@ref(tab:OMparsAdam), with distributions and correlations provided in Figures \@ref(fig:OMparscorAdam1)-\@ref(fig:OMparscorAdam3). Annual deviations in the egg-smolt relationship and ocean mortality to age-2 are provided in Figures \@ref(fig:OMparswtAdam) and \@ref(fig:OMparswtoAdam). Prior and posterior estimates are provided in Figure \@ref(fig:priorpostAdam).
+Estimated parameters are provided in Table \@ref(tab:OMparsAdam), with distributions and correlations provided in Figures \@ref(fig:fig-OMparscorAdam1)-\@ref(fig:fig-OMparscorAdam3). Annual deviations in the egg-smolt relationship and ocean mortality to age-2 are provided in Figures \@ref(fig:fig-OMparswtAdam) and \@ref(fig:fig-OMparswtoAdam). Prior and posterior estimates are provided in Figure \@ref(fig:fig-priorpostAdam).
 
 
 ```{r OMparsAdam, tab.cap="Table of parameters for Adam River estimated in the conditioning model"}
@@ -213,7 +214,7 @@ readRDS(here::here("data", "cm_OUT_Adam.rds"))
 
 
 
-```{r OMparscorAdam1, fig.cap="Correlations among population parameter estimates for Adam River", fig.width = 5, fig.height = 5}
+```{r fig-OMparscorAdam1, fig.cap="Correlations among population parameter estimates for Adam River", fig.width = 4, fig.height = 4}
 
 knitr::include_graphics(here::here("figures", "diagnosticCorAdam1.png"), 
                        )
@@ -222,7 +223,7 @@ knitr::include_graphics(here::here("figures", "diagnosticCorAdam1.png"),
 ```
 
 
-```{r OMparscorAdam2, fig.cap="Correlations among parameter estimates for Adam River, for  vulnerability-at-age parameters", fig.width=6*0.75, fig.height=5*0.75}
+```{r fig-OMparscorAdam2, fig.cap="Correlations among parameter estimates for Adam River, for  vulnerability-at-age parameters", fig.width=3, fig.height=3}
 
 knitr::include_graphics(here::here("figures", "diagnosticCorAdam2.png"))
 
@@ -230,7 +231,7 @@ knitr::include_graphics(here::here("figures", "diagnosticCorAdam2.png"))
 ```
 
 
-```{r OMparscorAdam3, fig.cap="Correlations among parameter estimates for Adam River, for maturity-at-age and variance parameters", fig.width=6*0.75, fig.height=5*0.75}
+```{r fig-OMparscorAdam3, fig.cap="Correlations among parameter estimates for Adam River, for maturity-at-age and variance parameters", fig.width=6, fig.height=6}
 
 knitr::include_graphics(here::here("figures", "diagnosticCorAdam3.png"))
 
@@ -238,14 +239,14 @@ knitr::include_graphics(here::here("figures", "diagnosticCorAdam3.png"))
 ```
 
 
-```{r OMparswtAdam, fig.cap="Posterior estimates of egg mortality deviates from the egg-smolt Ricker relationship for Adam River (medians and 95% prediction interval)."}
+```{r fig-OMparswtAdam, fig.cap="Posterior estimates of egg mortality deviates from the egg-smolt Ricker relationship for Adam River (medians and 95% prediction interval).", fig.width = 4, fig.height = 3.33}
 
 knitr::include_graphics(here::here("figures", "wtAdam.png"))
 
 
 ```
 
-```{r OMparswtoAdam, fig.cap="Posterior estimates of age-1 mortality deviates for Adam River (medians and 95% prediction interval)."}
+```{r fig-OMparswtoAdam, fig.cap="Posterior estimates of age-1 mortality deviates for Adam River (medians and 95% prediction interval).", fig.width = 4, fig.height = 3.33}
 
 knitr::include_graphics(here::here("figures", "wtoAdam.png"))
 
@@ -253,10 +254,10 @@ knitr::include_graphics(here::here("figures", "wtoAdam.png"))
 ```
 
 
-```{r priorpostAdam, fig.cap="Prior (line) and posterior (histogram) for parameter estimates from the conditioning model. For age-2 and 3 vulnerability to pre-terminal fisheries, the prior distributions are flat and are indistinguishable from the x-axis.", fig.width=6, fig.height=6}
+```{r fig-priorpostAdam, fig.cap="Prior (line) and posterior (histogram) distributions for parameter estimates from the conditioning model for Adam River. For age-2 and 3 vulnerability to pre-terminal fisheries, the prior distributions are flat and are indistinguishable from the x-axis.", fig.width=6, fig.height=6}
 
 knitr::include_graphics(here::here("figures", "PriorPostMatAdam.png"))
 
 ```
 
-Complete outputs of all derived variables are available on Zenodo here: (to be filled in).<!-- to be filled -->
+Complete outputs for all estimated and derived variables are available on Zenodo (to be posted prior to submission).<!--CH: to post html files-->

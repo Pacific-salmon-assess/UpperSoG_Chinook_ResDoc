@@ -71,9 +71,9 @@ Escapement abundances prior to removals for brood and other purposes were extrac
 
 #### CWT releases and recoveries
 
-CWT recovery data were extracted from the CTC ‘camp’ data stream, with assignments to fisheries as for Quinsam and Campbell Rivers with one exception.  Recoveries from one terminal fishery, North Georgia Strait Freshwater Sport (“TGS FS”), were assigned to escapement as Nimpkish River fish are not thought to be vulnerable to this fishery. As for Quinsam/Campbelll, CWT recoveries from the following fisheries were included in the time-series for terminal recoveries: Johnstone Strait Terminal Sport (“TJNST TERM S”) and North Georgia Strait Terminal Sport (“TGEO ST TERM S”). Unlike Adam and Salmon River, Nimpkish River salmon migrate through mainland inlets and are vulnerable to North Georgia Strait Terminal Sport fishery that operates in these areas (M. Clarke pers. comm. DFO Stock Assessment, BC Islands and Coastal Area). <!--Matt, do you have a map we can use to show this?-->
+CWT recovery data were extracted from the CTC ‘camp’ data stream, with assignments to fisheries as for Quinsam and Campbell Rivers with one exception.  Recoveries from one terminal fishery, North Georgia Strait Freshwater Sport (“TGS FS”), were assigned to escapement as Nimpkish River fish are not thought to be vulnerable to this fishery. As for Quinsam/Campbell, CWT recoveries from the following fisheries were included in the time-series for terminal recoveries: Johnstone Strait Terminal Sport (“TJNST TERM S”) and North Georgia Strait Terminal Sport (“TGEO ST TERM S”). Unlike Adam and Salmon River, Nimpkish River salmon migrate through mainland inlets and are vulnerable to North Georgia Strait Terminal Sport fishery that operates in these areas (M. Clarke pers. comm. DFO Stock Assessment, BC Islands and Coastal Area). <!--Matt, do you have a map we can use to show this?-->
 
-As above, only traditional releases (smolt 0+ and seapen0+) were included.
+As above, only traditional releases (smolt 0+ and seapen 0+) were included.
 
 
 CWT releases and recoveries from 2001-2024 were included to match the start date of the escapement time-series. Available 2025 CWT recovery data do not include US recoveries so were omitted.

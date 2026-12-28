@@ -1,7 +1,7 @@
 
 \newpage
 
-# APPENDIX `r new_appendix()`. PARAMETERS FOR OPERATING MODEL {#app:app-ompars}
+# APPENDIX `r new_appendix()`. PARAMETERS USED IN THE OPERATING MODEL {#app:app-ompars}
 
 ---
 ```{r ompars-table-function}

@@ -3,13 +3,13 @@
 
 # METHODS{#Methods}
 
-<!-- CH comment: note for the Nation 'Namgis - both a and g are underlined and there is an apostrophe at the start. Not sure how to do this in Rmd-->
-'N$a\u0331$ $\u0061\u0332$ 'N\u0061\u0332   a\u0331 'Na\u0332 
-
-'N$\underline{a}$m$\underline{g}$is
+<!-- CH comment: note for the Nation 'Na̲mg̲is - both a and g are underlined and there is an apostrophe at the start. 
 
 'Na̲mg̲is
-'Na̲mg̱is
+
+-->
+
+
 
 ## SUMMARY
 
@@ -37,7 +37,7 @@ The conditioning model uses spawner abundances, CWT releases and recoveries, and
 
 The model was fit in a Bayesian framework in RTMB (v1.9) using R version 4.5.1 [@r_core_team_r_2025]. Code for the conditioning model is provided in the [salmonMSE Github repository](https://github.com/Blue-Matter/salmonMSE) and applied in the Upper Strait of Georgia Chinook [Github repository](https://github.com/Pacific-salmon-assess/UpperSoG_Chinook).
 
-```{r fig-cm, fig.cap="Schematic of the conditioning model summarizing interactions among key parameters, constants, and state variables modelled in the conditioning model (adapted from Filipovic et al in press). Orange arrows and rectangles represent estimated freshwater and ocean mortality rates. Green arrows and rectangles represent estimated maturation rates. Blue arrows and rectangles represent estimated exploitation. Black rectangles represent assumed constants.  Black circles represent life stage-specific abundances and blue circles are catches. Grey circles, boxes and arrows represent hatchery dynamics not explicitly modelled in the conditioning model, that are inferred from hatchery releases. Asterisk denotes enroute mortality that occured after escapement, though for CWT escapement recoveries, enroute mortality was assumed to occur before escapaement.", fig.width=6.5, fig.height=3.2}
+```{r fig-cm, fig.cap="Schematic of the conditioning model summarizing interactions among key parameters, constants, and state variables modelled in the conditioning model (adapted from Filipovic et al in press). Orange arrows and rectangles represent estimated freshwater and ocean mortality rates. Green arrows and rectangles represent estimated maturation rates. Blue arrows and rectangles represent estimated exploitation. Black rectangles represent assumed constants.  Black circles represent life stage-specific abundances and blue circles are catches. Grey circles, boxes and arrows represent hatchery dynamics not explicitly modelled in the conditioning model, that are inferred from hatchery releases. Asterisk denotes enroute mortality that occurred after escapement, though for CWT escapement recoveries, enroute mortality was assumed to occur before escapement.", fig.width=6.5, fig.height=3.2}
 
 knitr::include_graphics(here("figures", "CM-flowchartv2.png"))
 
@@ -97,7 +97,7 @@ knitr::include_graphics(here("figures", "cwtQCrect.png"))
 
 ```
 
-```{r fig-cwtrec3, fig.cap="Quinsam River Chinook CWT recoveries at age in escapement (points with dotted lines) and posterior predicted values (medians and 95% prediction intervals).", fig.width=4, fig.height=4}
+```{r fig-cwtrec3, fig.cap="Quinsam River Chinook CWT recoveries at age in escapement (points with dotted lines) and posterior predicted values (medians and 95% prediction intervals).", fig.width=5, fig.height=5}
 
 knitr::include_graphics(here("figures", "cwtQCrecesc.png"))
   # SEe 00-plot-UpperSoG-data.R
@@ -254,6 +254,8 @@ We further calculated population-specific $U_{MSY}$ values using Eqn. \@ref(eq:u
 
 ### RAPID STATUS ASSESSMENT: CU-BASED LRP
 
+The CU status-based LRP  [@dfo_methodologies_2022] is used to evaluate SMU status against the LRP. SMU status is identified as below the LRP if at least one component CU is in the Red zone [@dfo_methodologies_2022].
+
 CU status was assessed using the WSP Rapid Status assessment approach [@dfoRapidStatusApproximations2024; @pestal_state_2023], applied to the aggregate of the natural-dominated populations: Nimpkish, Salmon and Adam Rivers. The Rapid Status Assessment approach was developed to provide widely applicable, comparable, reproducible, transparent, and objective CU statuses based on conservation biology principles that were initially applied to International Union for Conservation of Nature (IUCN) assessment processes and adapted for Pacific salmon [@grant_speed_2026]. 
 
 A status of Green, Amber, or Red was assigned to each year of the historical time-series, representing low, moderate and high extinction risk. Status zones were identified using a combination of metrics and benchmarks according to an algorithm designed to align with expert opinion on the determination of status. Confidence levels were also assigned annually, categorized into low, moderate or high confidence. 
@@ -300,7 +302,7 @@ Interannual variability in exploitation rates can result from uncertainty in the
 
 #### HATCHERY COMPONENT
 
-The hatchery component defines parameters related to hatchery management: the target number of subyearling hatchery releases and the brood rule related to the maximum proportion of escapement used for brood collection, and calculates broodtake and resulting hatchery production using information on available spawners, and fecundity and survival rates in the hatchery.  In projections, a range of target subyearling hatchery  releases from 50% to 200% of the recent 5-year average values were evaluated in increments of 10%.  
+The hatchery component defines parameters related to hatchery management: the target number of subyearling hatchery releases and the brood rule related to the maximum proportion of escapement used for brood collection, and calculates broodtake and resulting hatchery production using information on available spawners, and fecundity and survival rates in the hatchery.  In projections, a range of target subyearling hatchery  releases from 50% to 200% of the recent 5-year average values were evaluated in increments of 10%.  Although, a doubling of hatchery production is not plausible given facility constraints, this upper limit is included to illustrate hatchery production levels associated with a change in population designation.
 
 Hatchery production was included in the operating model for Quinsam/Campbell, Salmon and Nimpkish Rivers. For these populations, a portion of fish were removed from the spawner grounds for broodtake aligned with the numbers required to achieve target hatchery releases, and for Quinsam/Campbell Rivers only, a proportion of hatchery-origin (marked) spawning fish were also removed for CWT sampling, estimated from the average proportion of spawner abundances removed for purposes other than brood collection over the historical record relative to total hatchery-origin spawners. 
 
@@ -318,7 +320,7 @@ Projections were initialized from the posterior estimates of age-specific abunda
 
 ### PERFORMANCE MEASURES
 
-Performance was evaluated as the median values in the last year of the projection, at the level of individual populations and aggregated to the SMU. Performance metrics were abundance of spawners, probability of spawners abundances being above lower and upper benchmarks, total returns, PNI, total catch, pre-terminal catch, terminal catch, hatchery-origin catch (pre-terminal and terminal combined), and natural-origin catch (pre-terminal and terminal combined). These performance metrics were provided in performance metric-specific contour plots across a range of pre-terminal exploitation rates and magnitude of hatchery releases. 
+Performance was evaluated as the median values in the last year of the projection, at the level of individual populations and aggregated to the SMU. Performance metrics were abundance of spawners, probability of spawners abundances being above lower and upper benchmarks, total returns, PNI, total catch, pre-terminal catch, terminal catch, hatchery-origin catch (pre-terminal and terminal combined), and natural-origin catch (pre-terminal and terminal combined). These performance metrics were provided in contour plots across a range of pre-terminal exploitation rates and magnitude of hatchery releases. 
 Performance was further evaluated in trade-off plots highlighting the combined influence of pre-terminal exploitation and hatchery releases on (a) spawners and catch metrics, and (b) PNI and catch metrics. At the SMU level, aggregate PNI was evaluated as the probability that all three natural dominated-populations had PNI values >0.8, the lower threshold for 'integrated-wild' designation [@withler_genetically_2018]. 
 
 ### SENSITIVITY ANALYSES
@@ -349,7 +351,7 @@ knitr::include_graphics(here("figures", "AgeComb.png"))
 We also ran sensitivity analyses increasing and decreasing the magnitude of annual deviations in the egg-smolt Ricker relationship (Fig. \@ref(fig:fig-sdev1)) by 25% given hypothesized increases in the variability in population dynamics under climate change and possible decreases under habitat mitigation. 
 
 
-```{r wtdev, fig.cap="Distribution of deviations in egg-smolt survival for base case (black) and sensitivity analyses for 25% reduction (blue) and 25% increase (red) in the magnitude of deviations, for Quinsam Campbell. Similar changes were implemented for the 3 natural-dominated populations." , fig.width=4, fig.height=8}
+```{r wtdev, fig.cap="Distribution of deviations in egg-smolt survival for base case (black) and sensitivity analyses for 25% reduction (blue) and 25% increase (red) in the magnitude of deviations, for Quinsam Campbell. Similar changes were implemented for the 3 natural-dominated populations." , fig.width= 3, fig.height= 2.7}
 
 knitr::include_graphics(here("figures", "wtdev_dist_qc.png"))
 
