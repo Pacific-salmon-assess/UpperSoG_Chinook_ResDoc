@@ -273,10 +273,10 @@ Projections were implemented using salmonMSE (v 3.1.0), a management strategy ev
 Outcomes were summarized over multiple performance metrics related harvest, conservation, and wildness objectives for the hatchery, including total catches, the probability of exceeding spawner abundance benchmarks or reference points, and probability of being above PNI (proportionate natural influence) thresholds, as described in more detail below. 
 
 
-```{r salmonMSE, fig.cap="Conceptual diagram of the salmonMSE projection tool applied to Upper Strait of Georgia Chinook, adapted from Huynh et al. (in press)." , fig.width=6, fig.height=3}
+```{r salmonMSE, fig.cap="Conceptual diagram of the salmonMSE projection tool applied to Upper Strait of Georgia Chinook, adapted from Huynh et al. (in press)." , fig.width=6, fig.height=2.7}
 
-knitr::include_graphics(here("figures", "salmonMSE_flowchart_draft_v2_cropped.png"))
-# From salmonMSE tech report
+knitr::include_graphics(here("figures", "salmonMSE_flowchart_cropped.png"))
+# Adapted from salmonMSE tech report
 
 ```
 
@@ -315,7 +315,7 @@ These brood collection rules did not include limits on the proportion of natural
 
 The biological, harvest, and hatchery components of the operating model structures align with those components of the conditioning model to ensure estimated parameters represent dynamics expected under projected management scenarios. Three exceptions are that the hatchery component of the operating model include (1) hatchery survival rates inferred from expert sources not included in the conditioning model as the conditioning model used the historical time-series of hatchery releases as data input, (2) inputs for target hatchery releases and brood collection rules, and (3) fitness impacts of introgression between natural-origin and hatchery-origin fish and relative reproductive success of hatchery-origin spawners. These additions allowed for the evaluation of hatchery management options for the target number of hatchery releases given the assumed brood collection rule and fitness impacts.
 
-Projections were initialized from the posterior estimates of age-specific abundances in the final generation of the conditioning model, and run over 30 years and 500 Monte Carlo trials, the number of trials required to stabilize performance metrics on the probability of achieving conservation outcomes. 
+Projections were initialized from the posterior estimates of age-specific abundances in the final generation of the conditioning model, and run over 30 years and 500 Monte Carlo trials, the number of trials required to stabilize performance metrics on the probability of achieving conservation outcomes. Thresholds for probability levels were adapted from the IPCC likelihood scale [@mastrandreaGuidanceNoteLead2010].
 
 
 ### PERFORMANCE MEASURES
@@ -335,7 +335,7 @@ knitr::include_graphics(here("figures", "msurv_dist.png"))
 ```
 
 
-In addition, alternative assumptions about the magnitude of terminal exploitation were explored to represent future scenarios of increased (by double) or decreased (by half) terminal exploitation.
+In addition, alternative assumptions about the magnitude of terminal exploitation were explored to represent future scenarios of increased (by double) or decreased (by half) harvest of mature fish.
 
 
 We also ran a sensitivity analysis using older ages at maturity for natural-origin populations. In the base case, ages-at-maturity were parameterized from the most recent generation of the conditioning model fit to CWTs from Quinsam/Campbell which reflect a trend toward younger ages in recent years, despite anecdotal evidence that natural dominated populations have not experienced declines in age at maturity. To reflect this hypothesis, we ran a sensitivity analyses where ages-at-maturity for natural-dominated populations were drawn from the second generation of the conditioning model after the burn-in period and prior to the declines in age, instead of from the last generation (Fig. \@ref(fig:AgeComb)). 

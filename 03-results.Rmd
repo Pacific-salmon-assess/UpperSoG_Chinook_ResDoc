@@ -175,7 +175,7 @@ knitr::include_graphics(here("figures", "R-PLOT_equilibrium_harvest_curves_Ugen.
 
 ### CANDIDATE USRS AND RR
 
-Two candidate USRs were derived for natural-dominated populations and one for the aggregate of the natural and hatchery dominated populations. An additional percentile-based value is presented, but is not recommended as an USR. 
+Two candidate USRs were derived for natural-dominated populations and one for the aggregate of the natural and hatchery dominated populations. An additional percentile-based value is presented, but is not recommended as an USR. For natural-dominated populations, we recommend the candidate USR based on equilibrium trade-off analyses.
 
 
 ```{r USRs, tab.cap = "Candidate USRs for the natural-dominated populations and aggregate of natural-dominated and hatchery-dominated populations, where percentile-based value is provided in row 4 but is not considered a candidate USR.", fig.width=5, fig.height=4}
@@ -199,7 +199,7 @@ The removal reference, $U_{MSY}$, is estimated at 35% (27%-41% interquartile ran
 
 ## SMU ASSESSMENT{#SMUAss}
 
-CU status, Catch, spawners, exploitation rates and adult recruits are provided as a basis for the assessment of this SMU (Fig. \@ref(fig:fig-fourpanel)). This SMU contains only one SMU and CU status is assessed as Amber indicating SMU status above the CU-based LRP. The Rapid Status Algorithm identified this CU as being above Red zone consistently since 2008 (Appendix \@ref(app:app-rsa)).
+CU status, Catch, spawners, exploitation rates and adult recruits are provided as a basis for the assessment of this SMU (Fig. \@ref(fig:fig-fourpanel)). This SMU contains only one SMU and CU status is assessed as Amber indicating SMU status above the CU-based LRP. The Rapid Status Algorithm identified this CU as being above its lower benchmark and above the Red zone consistently since 2008 (Appendix \@ref(app:app-rsa)).
 
 Aggregate spawner abundances have been below the candidate USR since 2022, and the natural dominated populations have been above the candidate USR for natural-dominated populations since 2023 and above the CU-level lower benchmark since 2010. Total exploitation rates that combine adult-equivalent pre-terminal and terminal exploitation rates were near the RR for most of the time-series, with exploitation rates much higher than the RR for Quinsam/Campbell in the early 1990s and both Quinsam/Campbell and Nimpkish between 2006-2012. Total exploitation rates have been above the RR for all populations since 2020.  
 
@@ -313,27 +313,27 @@ knitr::include_graphics(here("figures", "gto2_comb_Nimpkish.png"))
 
 For Salmon River, spawner abundances and returns increased as pre-terminal exploitation rates declined, as expected (Fig. \@ref(fig:fig-ic-sa1)).
 Under current pre-terminal exploitation rates and hatchery releases, there was a high probability (0.66-0.89) that spawner abundances were above both lower and upper benchmarks. 
-The probability of being above the lower benchmark increased to high (0.66-0.89) when hatchery releases increased above current levels and pre-terminal exploitation rates were reduced to ~20%, or at current pre-terminal exploitation rates when hatchery release were >150% of current levels.The probability of being above the upper benchmark increased to high (0.66-0.89) when hatchery releases increased above 1.5x current levels and pre-terminal exploitation rates were reduced to ~10%.
+The probability of being above the lower benchmark increased to high (0.66-0.89) when hatchery releases increased above current levels and pre-terminal exploitation rates were reduced to ~20%, or at current pre-terminal exploitation rates when hatchery release were >150% of current levels. The probability of being above the upper benchmark increased to high (0.66-0.89) when hatchery releases increased above 1.5x current levels and pre-terminal exploitation rates were reduced to ~10%.
 
 
 Catches were maximized above the $U_{MSY}$ exploitation rate, except for terminal catches which were maximized at relatively low exploitation rates when spawner abundances are relatively high  (Figs. \@ref(fig:fig-ic-sa2)- \@ref(fig:fig-ic-sa3)). Similar to results for Quinsam/Campbell and Nimpkish Rivers, spawner abundances, returns, and catches increased with hatchery releases while PNI declined. PNI declined with increases in pre-terminal exploitation rates following the decline in spawner abundances. PNI was above the threshold of 0.8 for the 'Integrated Wild' designation across all management scenarios evaluated here. The historical observed range of PNI is 0.66-0.94 (2007-2022).
 
 
-```{r fig-ic-sa1, fig.cap="Contour plots of performance metrics from projections of Salmon River Chinook along a gradient in hatchery releases as a proportion of most recent five-year average (x-axis) and a gradient in pre-terminal exploitation rates (y-axis). Performance is shown as median values among Monte Carlo trials for the last year of the projection for the metrics: abundance of natural spawners, abundance of returns, and probability of abundances being greater than Sgen and 85%Smsy. Dashed lines represent the recent 5-year average pre-terminal exploitation rate (horizontal) and hatchery releases (vertical, set to 1.0), and the solid horizontal line is the pre-terminal exploitation that when combined with the recent 5-year average terminal exploitation rate results in a combined exploitation equal to the aggregate Umsy for Salmon and Adam Rivers.", fig.width=6, fig.height=6}
+```{r fig-ic-sa1, fig.cap="Contour plots of performance metrics from projections of Salmon River Chinook along a gradient in hatchery releases as a proportion of most recent five-year average (x-axis) and a gradient in pre-terminal exploitation rates (y-axis). Performance is shown as median values among Monte Carlo trials for the last year of the projection for the metrics: abundance of natural spawners, abundance of returns, and probability of abundances being greater than Sgen and 85%Smsy. Dashed lines represent the recent 5-year average pre-terminal exploitation rate (horizontal) and hatchery releases (vertical, set to 1.0), and the solid horizontal line is the pre-terminal exploitation that when combined with the recent 5-year average terminal exploitation rate results in a combined exploitation equal to the aggregate Umsy for Salmon and Adam Rivers.", fig.width=7*0.6, fig.height=9*0.6}
 
 knitr::include_graphics(here("figures", "gic1_Salmon.png"))
 
 ```
 
 
-```{r fig-ic-sa2, fig.cap="Contour plots of performance metrics from projections of Salmon River Chinook along a gradient in hatchery releases as a proportion of most recent five-year average (x-axis) and a gradient in pre-terminal exploitation rates (y-axis). Performance is shown as median values among Monte Carlo trials for the last year of the projection for the metrics: PNI, total catch, hatchery-origin catch, and natural-origin catch. Dashed and solid lines are described in the caption above.", fig.width=6, fig.height=6}
+```{r fig-ic-sa2, fig.cap="Contour plots of performance metrics from projections of Salmon River Chinook along a gradient in hatchery releases as a proportion of most recent five-year average (x-axis) and a gradient in pre-terminal exploitation rates (y-axis). Performance is shown as median values among Monte Carlo trials for the last year of the projection for the metrics: PNI, total catch, hatchery-origin catch, and natural-origin catch. Dashed and solid lines are described in the caption above.", fig.width=7*0.6, fig.height=9*0.6}
 
 knitr::include_graphics(here("figures", "gic2_Salmon.png"))
 
 ```
 
 
-```{r fig-ic-sa3, fig.cap="Contour plots of performance metrics from projections of Salmon River Chinook along a gradient in hatchery releases as a proportion of most recent five-year average (x-axis) and a gradient in pre-terminal exploitation rates (y-axis). Performance is shown as median values among Monte Carlo trials for the last year of the projection for the metrics: pre-terminal catch and terminal-origin catch. Dashed and solid lines are described in the caption above.", fig.width=6, fig.height=6}
+```{r fig-ic-sa3, fig.cap="Contour plots of performance metrics from projections of Salmon River Chinook along a gradient in hatchery releases as a proportion of most recent five-year average (x-axis) and a gradient in pre-terminal exploitation rates (y-axis). Performance is shown as median values among Monte Carlo trials for the last year of the projection for the metrics: pre-terminal catch and terminal-origin catch. Dashed and solid lines are described in the caption above.", fig.width=7*0.6, fig.height=4.5*0.6}
 
 knitr::include_graphics(here("figures", "gic3_Salmon.png"))
 
@@ -345,7 +345,7 @@ knitr::include_graphics(here("figures", "gic3_Salmon.png"))
 The trade-off analysis between spawners and catch shows that under all pre-terminal exploitation and hatchery production levels examined here, spawner abundances were expected to be above lower and upper benchmarks, and that spawner and catch objectives were best achieved under high hatchery releases (2x current levels) and moderate pre-terminal exploitation rates (~30%) (top right quadrant of Fig. \@ref(fig:fig-gto1-sa)). 
 
 
-```{r fig-gto1-sa, fig.cap="Trade-off plot of median spawner abundances and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for Salmon River, for coarse increments of hatchery releases from 0.5-2.0x current levels. Fine scale increments of hatchery releases are not shown since projected values do not cross meaningful boundaries limiting utility of this presentation. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dotted and dashed lines are the lower and upper benchmarks, respectively. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=5*0.75, fig.height=8*0.75}
+```{r fig-gto1-sa, fig.cap="Trade-off plot of median spawner abundances and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for Salmon River, for coarse increments of hatchery releases from 0.5-2.0x current levels. Fine scale increments of hatchery releases are not shown since projected values do not cross meaningful boundaries limiting utility of this presentation. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dotted and dashed lines are the lower and upper benchmarks, respectively. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=5*0.75, fig.height=4*0.75}
 
 knitr::include_graphics(here("figures", "gto3_Salmon.png"))
 
@@ -353,7 +353,7 @@ knitr::include_graphics(here("figures", "gto3_Salmon.png"))
 
 The trade-off analysis between PNI and catch show that under all pre-terminal exploitation and hatchery release levels examined here, PNI was expected to be above the 0.8 threshold for the 'Integrate Wild' designation, and that both catch and PNI objectives were maximized at high exploitation and moderate-high hatchery releases.  (Fig. \@ref(fig:fig-gto2-sa)). 
 
-```{r fig-gto2-sa, fig.cap="Trade-off plot of median PNI and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for salmon River, for coarse increments of hatchery releases from 0.5-2.0x current levels. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dotted and dashed lines are the lower and upper benchmarks, respectively. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=5*0.75, fig.height=8*0.75}
+```{r fig-gto2-sa, fig.cap="Trade-off plot of median PNI and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for salmon River, for coarse increments of hatchery releases from 0.5-2.0x current levels. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dotted and dashed lines are the lower and upper benchmarks, respectively. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=5*0.75, fig.height=4*0.75}
 
 knitr::include_graphics(here("figures", "gto2_Salmon.png"))
 
@@ -369,7 +369,7 @@ The probability of being above both benchmark increased to high (0.66-0.89) when
 
 
 
-```{r fig-line-ad1, fig.cap="Performance from projections of Adam River Chinook along a gradient in pre-terminal exploitation rates (x-axis). Performance is shown as median values among Monte Carlo trials for the last year of the projection for the metrics: abundance of natural spawners (blue line, left y-axis), total catches (pink solid line, right y-axis), pre-terminal catches (pink dashed line), and terminal catches (pink dottted line). 95% credible intervals are provided for spawner abundances and total catch. The horizontal black dashed and dotted lines are the upper and lower benchmarks, respectively. The vertical dashed line is the current pre-terminal exploitation rate, and the vertical solid line is the pre-terminal exploitation rate that when combined with the recent 5-year average terminal exploitation rate results in a combined exploitation equal to the aggregate Umsy for Salmon and Adam Rivers.", fig.width=5, fig.height=5}
+```{r fig-line-ad1, fig.cap="Performance from projections of Adam River Chinook along a gradient in pre-terminal exploitation rates (x-axis). Performance is shown as median values among Monte Carlo trials for the last year of the projection for the metrics: abundance of natural spawners (blue line, left y-axis), total catches (pink solid line, right y-axis), pre-terminal catches (pink dashed line), and terminal catches (pink dottted line). 95% credible intervals are provided for spawner abundances and total catch. The horizontal black dashed and dotted lines are the upper and lower benchmarks, respectively. The vertical dashed line is the current pre-terminal exploitation rate, and the vertical solid line is the pre-terminal exploitation rate that when combined with the recent 5-year average terminal exploitation rate results in a combined exploitation equal to the aggregate Umsy for Salmon and Adam Rivers.", fig.width=4, fig.height=2.7}
 
 knitr::include_graphics(here("figures", "gline1_Adam.png"))
 
@@ -377,7 +377,7 @@ knitr::include_graphics(here("figures", "gline1_Adam.png"))
 
 
 
-```{r fig-line-ad2, fig.cap="Performance from projections of Adam River Chinook along a gradient in pre-terminal exploitation rates (x-axis). Performance is shown as median values among Monte Carlo trials for the last year of the projection for the metrics: probability of spawner abundances being above Sgen (pink line) and 85% Smsy (blue line). The horizontal dashed lines depict boundaries of low probabilty (<33%) and high probability (>66%). The vertical dashed line is the current pre-terminal exploitation rate, and the vertical solid line is the pre-terminal exploitation rate that when combined with the recent 5-year average terminal exploitation rate results in a combined exploitation equal to the aggregate Umsy for Salmon and Adam Rivers.", fig.width=5, fig.height=5}
+```{r fig-line-ad2, fig.cap="Performance from projections of Adam River Chinook along a gradient in pre-terminal exploitation rates (x-axis). Performance is shown as median values among Monte Carlo trials for the last year of the projection for the metrics: probability of spawner abundances being above Sgen (pink line) and 85% Smsy (blue line). The horizontal dashed lines depict boundaries of low probabilty (<33%) and high probability (>66%). The vertical dashed line is the current pre-terminal exploitation rate, and the vertical solid line is the pre-terminal exploitation rate that when combined with the recent 5-year average terminal exploitation rate results in a combined exploitation equal to the aggregate Umsy for Salmon and Adam Rivers.", fig.width=4, fig.height=2.7}
 
 knitr::include_graphics(here("figures", "gline2_Adam.png"))
 
@@ -388,12 +388,15 @@ knitr::include_graphics(here("figures", "gline2_Adam.png"))
 
 For the aggregate SMU, spawner abundances and returns increased as pre-terminal exploitation rates declined (Fig. \@ref(fig:fig-ic-agg1)). 
 
-At moderate-high pre-terminal exploitation rates, there was a moderate-low probability (<0.65) that spawner abundances were above both lower and upper benchmarks (Fig. \@ref(fig:fig-ic-agg1)). When the pre-terminal exploitation rate dropped below 25%, then the probability of being above the lower benchmark increased to high (0.66-0.89).  When the pre-terminal exploitation rate dropped below 10%, then the probability of being above the upper benchmark also increased to high.  
+At moderate-high pre-terminal exploitation rates, there was a moderate-low probability (<0.65) that spawner abundances from the natural-dominated populations were above $S_{gen}$ and 85%$S_{MSY}$ (Fig. \@ref(fig:fig-ic-agg1)), where 85%$S_{MSY}$ is considered a candidate USR for the natural-dominated component of the SMU (Table \@ref(tab:USRs)). When the pre-terminal exploitation rate dropped below 25%, then the probability of being above $S_{gen}$ increased to high (0.66-0.89).  When the pre-terminal exploitation rate dropped below 10%, then the probability of being above 85%$S_{MSY}$ also increased to high.  
 
-Catches were maximized above the $U_{MSY}$ exploitation rate, except for terminal catches which were maximized at relatively low exploitation rates when spawner abundances were relatively high (Fig. \@ref(fig:fig-ic-agg2)-\@ref(fig:fig-ic-agg3)). Spawner abundances, returns, and catches increased with hatchery releases.
+Catches were maximized above the $U_{MSY}$ exploitation rate, except for terminal catches which were maximized at relatively low exploitation rates when spawner abundances were relatively high (Figs. \@ref(fig:fig-ic-agg2)-\@ref(fig:fig-ic-agg3)). Spawner abundances, returns, and catches increased with hatchery releases.
+
+While over half of catch was identified as natural-origin, this includes fish that spawned in the wild but had parents that were hatchery origin and so are not considered 'wild' under the Wild Salmon Policy definition that requires parents to have spawned in the wild as well (Fig. \@ref(fig:fig-ic-agg3)). As expected, hatchery production had a larger impact on hatchery-origin catch than natural-origin catch.
 
 
-```{r fig-ic-agg1, fig.cap="Contour plots of performance metrics from projections of the aggregate SMU along a gradient in hatchery releases as a proportion of most recent five-year average (x-axis) and a gradient in pre-terminal exploitation rates (y-axis). Performance is shown as median values among Monte Carlo trials for the last year of the projection for the metrics: abundance of spawners aggregated over all populatoins, abundances of spawners aggregated over natural-dominated populations, probability of spawner abundances from natural-dominated populations being above the CU-level lower and upper benchmarks, Sgen and 85%Smsy, respectively. Dashed lines represent the recent 5-year average pre-terminal exploitation rate (horizontal) and hatchery releases (vertical, set to 1.0), and the solid horizontal line is the pre-terminal exploitation that when combined with the recent 5-year average terminal exploitation rate results in a combined exploitation equal to the aggregate Umsy for natural-dominated populations.", fig.width=7*0.6, fig.height=9*0.6}
+
+```{r fig-ic-agg1, fig.cap="Contour plots of performance metrics from projections of the aggregate SMU along a gradient in hatchery releases as a proportion of most recent five-year average (x-axis) and a gradient in pre-terminal exploitation rates (y-axis). Performance is shown as median values among Monte Carlo trials for the last year of the projection for the metrics: abundance of spawners aggregated over all populations, abundances of spawners aggregated over natural-dominated populations, probability of spawner abundances from natural-dominated populations being above  Sgen and 85%Smsy, respectively. Dashed lines represent the recent 5-year average pre-terminal exploitation rate (horizontal) and hatchery releases (vertical, set to 1.0), and the solid horizontal line is the pre-terminal exploitation that when combined with the recent 5-year average terminal exploitation rate results in a combined exploitation equal to the aggregate Umsy for natural-dominated populations.", fig.width=7*0.6, fig.height=9*0.6}
 
 knitr::include_graphics(here("figures", "gic1_Agg..png"))
 
@@ -414,7 +417,7 @@ knitr::include_graphics(here("figures", "gic3_Agg..png"))
 
 
 
-The trade-off analysis between spawners and catch shows that under moderate pre-terminal exploitation rates, spawner abundances from natural-dominated populations were expected to be above the USR, and that spawner and catch objectives were best achieved under high hatchery releases (2x current levels) and moderate pre-terminal exploitation rates (~30%) (top right quadrant of Fig. \@ref(fig:fig-gto1-agg)). 
+The trade-off analysis between spawners and catch shows that under moderate pre-terminal exploitation rates, spawner abundances from natural-dominated populations were expected to be above the candidate USR, and that spawner and catch objectives were best achieved under high hatchery releases (2x current levels) and moderate pre-terminal exploitation rates (~30%) (top right quadrant of Fig. \@ref(fig:fig-gto1-agg)). 
 
 
 ```{r fig-gto1-agg, fig.cap="Trade-off plot of median spawner abundances from natural-dominated populations and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels (a), and fine-scale increments from 0.7-1.3x current levels (b). The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line is the candidate USR for the natural-dominated populations.  The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=5*0.75, fig.height=8*0.75}
@@ -425,7 +428,7 @@ knitr::include_graphics(here("figures", "gto1_Agg.png"))
 
 The trade-off analysis between PNI and catch show that under current and slightly higher hatchery release levels (<1.2x current levels), there is at least a 50% probability of natural-dominated populations having PNI values that exceed 0.8, the threshold for the 'Integrate Wild' designation, as long as pre-terminal exploitation rates remain below 40% (Fig. \@ref(fig:fig-gto2-agg)). At high exploitation rates and moderate hatchery releases, or at high hatchery releases, the probability of all populations having PNI values >0.8 drops below 50% (Fig. \@ref(fig:fig-gto2-agg)). 
 
-```{r fig-gto2-agg, fig.cap="Trade-off plot between the probability of all natural-dominated popluations having PNI>0.8 and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels (a), and fine-scale increments from 0.8-1.2x current levels (b). The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line indicates 50% probability. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=5*0.75, fig.height=8*0.75}
+```{r fig-gto2-agg, fig.cap="Trade-off plot between the probability of all natural-dominated populations having PNI>0.8 and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels (a), and fine-scale increments from 0.8-1.2x current levels (b). The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line indicates 50% probability. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=5*0.75, fig.height=8*0.75}
 
 knitr::include_graphics(here("figures", "gto5_Agg.png"))
 
@@ -436,16 +439,16 @@ knitr::include_graphics(here("figures", "gto5_Agg.png"))
 
 #### MARINE SURVIVAL
 <!-- briefly describe low and high scenarios-->
+We found that under high marine survival (mean equal to the 75th percentile of estimated marine survival to age-2) spawner abundances from natural-dominated populations exceeded the candidate USR except at low hatchery production (0.5x current levels) and high pre-terminal exploitation (~50%) (Fig. \@ref(fig:fig-gto1-ms)).  Under low exploitation (mean equal to the 25th percentile of estimated marine survival to age-2), spawner abundances were mostly below the candidate USR except at low exploitation rates (<20%). While marine survival had a positive impact on catches, the probability of PNI exceeding 0.8 for all natural-dominated populations was independent of marine survival except at high exploitation rates, as it impacted both natural-origin and hatchery-origin fish similarly (Fig. \@ref(fig:fig-gto2-ms)).
 
-
-```{r fig-gto1-ms, fig.cap="Trade-off plot of median spawner abundances from natural-dominated populations and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under three scenarios of marine survival: (a) low, (b) base-case, and (c) high. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line is the candidate USR for the natural-dominated populations.  The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=3.25}
+```{r fig-gto1-ms, fig.cap="Trade-off plot of median spawner abundances from natural-dominated populations and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under three scenarios of marine survival: (a) low, (b) base-case, and (c) high. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line is the candidate USR for the natural-dominated populations.  The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=2.5}
 
 knitr::include_graphics(here("figures", "gto1_Agg_ms.png"))
 
 ```
 
 
-```{r fig-gto2-ms, fig.cap="Trade-off plot between the probability of all natural-dominated popluations having PNI>0.8 and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under three scenarios of marine survival: (a) low, (b) base-case, and (c) high. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line indicates 50% probability. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=3.25}
+```{r fig-gto2-ms, fig.cap="Trade-off plot between the probability of all natural-dominated populations having PNI>0.8 and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under three scenarios of marine survival: (a) low, (b) base-case, and (c) high. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line indicates 50% probability. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=2.5}
 
 knitr::include_graphics(here("figures", "gto5_Agg_ms.png"))
 
@@ -453,16 +456,17 @@ knitr::include_graphics(here("figures", "gto5_Agg_ms.png"))
 
 #### TERMINAL EXPLOITATION
 
-<!-- briefly describe low and high scenarios-->
+A reduction in terminal exploitation to half of current values had minimal impacts on spawner abundances, catch and the probability of PNI exceeding 0.8 for all natural-dominated populations, and doubling resulted in spawner abundances from natural populations being slightly below the candidate USR (Figs. \@ref(fig:fig-gto1-ut)-\@ref(fig:fig-gto2-ut)), and minimal impacts on PNI. 
 
-```{r fig-gto1-ut, fig.cap="Trade-off plot of median spawner abundances from natural-dominated populations and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under three scenarios of terminal exploitation: (a) low, (b) base-case, and (c) high. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line is the candidate USR for the natural-dominated populations.  The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=3.25}
+
+```{r fig-gto1-ut, fig.cap="Trade-off plot of median spawner abundances from natural-dominated populations and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under three scenarios of terminal exploitation: (a) low, (b) base-case, and (c) high. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line is the candidate USR for the natural-dominated populations.  The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=2.5}
 
 knitr::include_graphics(here("figures", "gto1_Agg_ut.png"))
 
 ```
 
 
-```{r fig-gto2-ut, fig.cap="Trade-off plot between the probability of all natural-dominated popluations having PNI>0.8 and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under three scenarios of terminal exploitation: (a) low, (b) base-case, and (c) high. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line indicates 50% probability. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=3.25}
+```{r fig-gto2-ut, fig.cap="Trade-off plot between the probability of all natural-dominated populations having PNI>0.8 and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under three scenarios of terminal exploitation: (a) low, (b) base-case, and (c) high. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line indicates 50% probability. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=2.5}
 
 knitr::include_graphics(here("figures", "gto5_Agg_ut.png"))
 
@@ -470,32 +474,35 @@ knitr::include_graphics(here("figures", "gto5_Agg_ut.png"))
 
 
 #### AGE AT MATURITY
-<!-- briefly describe late scenario-->
 
-```{r fig-gto1-age, fig.cap="Trade-off plot of median spawner abundances from natural-dominated populations and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under two scenarios of age-at-maturity: (a) base-case and (b) late. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line is the candidate USR for the natural-dominated populations. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=3.25}
+An increase in age-at-maturity for natural-dominated populations, as estimated from the early part of the time-series, had minimal impacts on spawner abundances, catch and the probability of PNI exceeding 0.8 for all natural-dominated populations (Figs. \@ref(fig:fig-gto1-age)-\@ref(fig:fig-gto2-age)). 
+
+
+```{r fig-gto1-age, fig.cap="Trade-off plot of median spawner abundances from natural-dominated populations and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under two scenarios of age-at-maturity: (a) base-case and (b) late. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line is the candidate USR for the natural-dominated populations. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=3}
 
 knitr::include_graphics(here("figures", "gto1_Agg_age.png"))
 
 ```
 
 
-```{r fig-gto2-age, fig.cap="Trade-off plot between the probability of all natural-dominated popluations having PNI>0.8 and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under two scenarios of age-at-maturity: (a) base-case and (b) late. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line indicates 50% probability. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=3.25}
+```{r fig-gto2-age, fig.cap="Trade-off plot between the probability of all natural-dominated populations having PNI>0.8 and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under two scenarios of age-at-maturity: (a) base-case and (b) late. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line indicates 50% probability. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=3}
 
 knitr::include_graphics(here("figures", "gto5_Agg_age.png"))
 
 ```
 
 #### MAGNITUDE OF EGG-SMOLT RECRUITMENT DEVIATIONS
-<!-- briefly describe late scenario-->
 
-```{r fig-gto1-wt, fig.cap="Trade-off plot of median spawner abundances from natural-dominated populations and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under three scenarios of the magnitude of egg-smolt recruitment deviations: (a) low, (b) base-case and (c) high. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line is the candidate USR for the natural-dominated populations. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=3.25}
+An increase in the magnitude of egg-smolt recruitment deviations by 25% resulted in small increases in spawner abundances and catch as large positive deviations enhanced the populations more that negative deviations depleted them (Fig. \@ref(fig:fig-gto1-wt)). The opposite occurred for reductions in egg-smolt recruitment deviations, and the impacts on PNI were negligible (Fig. \@ref(fig:fig-gto2-wt)). 
+
+```{r fig-gto1-wt, fig.cap="Trade-off plot of median spawner abundances from natural-dominated populations and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under three scenarios of the magnitude of egg-smolt recruitment deviations: (a) low, (b) base-case and (c) high. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line is the candidate USR for the natural-dominated populations. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=2.5}
 
 knitr::include_graphics(here("figures", "gto1_Agg_wt.png"))
 
 ```
 
 
-```{r fig-gto2-wt, fig.cap="Trade-off plot between the probability of all natural-dominated popluations having PNI>0.8 and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under three scenarios of the magnitude of egg-smolt recruitment deviations: (a) low, (b) base-case and (c) high. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line indicates 50% probability. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=3.25}
+```{r fig-gto2-wt, fig.cap="Trade-off plot between the probability of all natural-dominated populations having PNI>0.8 and mean aggregate catch (pre-terminal and terminal) including gradients in pre-terminal exploitation rates (colours) and hatchery production (symbols) for the aggregate SMU, for coarse increments of hatchery releases from 0.5-2.0x current levels, under three scenarios of the magnitude of egg-smolt recruitment deviations: (a) low, (b) base-case and (c) high. The horizontal dashed line is the median catch from the most recent 10 years, and the vertical dashed line indicates 50% probability. The hollow circle represents the pre-terminal exploitation and hatchery releases associated with current levels.", fig.width=6.5, fig.height=2.5}
 
 knitr::include_graphics(here("figures", "gto5_Agg_wt.png"))
 
